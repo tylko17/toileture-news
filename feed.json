@@ -1,0 +1,3131 @@
+{
+ "generated": "2026-12-26T06:17:45",
+ "stories": [
+  {
+   "id": "local-2026-12-24-bda7f459",
+   "headline": "Tripoli's airport reopens after 12 years",
+   "category": "Business and economy",
+   "date": "2026-12-24",
+   "developing": false,
+   "sources": [
+    {
+     "outlet": "DW",
+     "url": "https://www.dw.com/en/libya-reopens-tripoli-airport-after-12-year-closure-due-to-conflict/a-80293705"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Libya",
+     "url": "https://en.wikipedia.org/wiki/Libya"
+    },
+    {
+     "outlet": "Wikipedia: Tripoli International Airport",
+     "url": "https://en.wikipedia.org/wiki/Tripoli_International_Airport"
+    },
+    {
+     "outlet": "Wikipedia: Commercial aviation",
+     "url": "https://en.wikipedia.org/wiki/Commercial_aviation"
+    },
+    {
+     "outlet": "Wikipedia: Civil war",
+     "url": "https://en.wikipedia.org/wiki/Civil_war"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "airport back from a 12-year nap ✈️",
+     "imageCredit": "Wikimedia Commons, via “Tripoli International Airport”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_ff1c72f2a32a.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "libya just reopened tripoli's big airport for planes you buy tickets for.",
+     "imageCredit": "Wikimedia Commons, via “Tripoli International Airport”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_95036d8c5c0a.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "12 years ago, a fight inside the country badly broke it.",
+     "imageCredit": "Wikimedia Commons, via “Civil war”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_79f39a6c4465.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "years without ticket planes",
+     "stat": "12",
+     "imageCredit": "Wikimedia Commons, via “Commercial aviation”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_556d9ed827ec.jpg"
+    },
+    {
+     "kind": "reaction",
+     "text": "twist: the country's boss wants a second airport building",
+     "emoji": "😮",
+     "imageCredit": "Wikimedia Commons, via “Tripoli International Airport”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_e5f8b7611d33.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "airports are like a country's big front door. libya's main door to the sky is open again.",
+     "imageCredit": "Wikimedia Commons, via “Libya”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_2096a3e873fa.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "and it's just 24 km from the middle of tripoli.",
+     "imageCredit": "Wikimedia Commons, via “Libya”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_2b6cb036e6ee.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-24-f6d8c286",
+   "headline": "1.1 million Singapore health records snooped",
+   "category": "Law and crime",
+   "date": "2026-12-24",
+   "developing": false,
+   "sources": [
+    {
+     "outlet": "CNA",
+     "url": "https://www.channelnewsasia.com/singapore/nhg-cybersecurity-incident-personal-data-synpaxe-6735791"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Singapore",
+     "url": "https://en.wikipedia.org/wiki/Singapore"
+    },
+    {
+     "outlet": "Wikipedia: Personal data",
+     "url": "https://en.wikipedia.org/wiki/Personal_data"
+    },
+    {
+     "outlet": "Wikipedia: NHG Health",
+     "url": "https://en.wikipedia.org/wiki/NHG_Health"
+    },
+    {
+     "outlet": "Wikipedia: National Registration Identity Card",
+     "url": "https://en.wikipedia.org/wiki/National_Registration_Identity_Card"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "1.1 million people's info got snooped 👀",
+     "imageCredit": "Wikimedia Commons, via “Singapore”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_c5fdee95bf70.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "a singapore health group's customer info was opened by someone not allowed.",
+     "imageCredit": "Wikimedia Commons, via “NHG Health”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_e9eaeb213029.jpg"
+    },
+    {
+     "kind": "reaction",
+     "text": "even their id card numbers were in there",
+     "emoji": "😬",
+     "imageCredit": "Wikimedia Commons, via “National Registration Identity Card”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_7fe44f206b37.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "people whose info was seen",
+     "stat": "1.1 million",
+     "imageCredit": "Wikimedia Commons, via “Singapore”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_0084d97c9fe2.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "your id number is like your locker code. strangers shouldn't have it. kids there get one around 15.",
+     "imageCredit": "Wikimedia Commons, via “Singapore”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_c5fdee95bf70.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "nhg helps care for 1.5 million people in central and north singapore.",
+     "imageCredit": "Wikimedia Commons, via “NHG Health”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_e9eaeb213029.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-25-2c60cb66",
+   "headline": "AI may have helped hack Korea's customs",
+   "category": "Law and crime",
+   "date": "2026-12-25",
+   "developing": true,
+   "sources": [
+    {
+     "outlet": "Reuters",
+     "url": "https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: South Korea",
+     "url": "https://en.wikipedia.org/wiki/South_Korea"
+    },
+    {
+     "outlet": "Wikipedia: Korea Customs Service",
+     "url": "https://en.wikipedia.org/wiki/Korea_Customs_Service"
+    },
+    {
+     "outlet": "Wikipedia: Artificial intelligence",
+     "url": "https://en.wikipedia.org/wiki/Artificial_intelligence"
+    },
+    {
+     "outlet": "Wikipedia: Cyberattack",
+     "url": "https://en.wikipedia.org/wiki/Cyberattack"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "a robot brain may have helped hackers 🤖",
+     "imageCredit": "Wikimedia Commons, via “Artificial intelligence”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_5f7918135469.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "south korea's customs, the folks who check what travelers bring in, may've been hacked.",
+     "imageCredit": "Wikimedia Commons, via “Korea Customs Service”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_ae72502bbc7f.jpg"
+    },
+    {
+     "kind": "reaction",
+     "text": "the twist: they think AI helped do it",
+     "emoji": "😳",
+     "imageCredit": "Wikimedia Commons, via “Artificial intelligence”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_5d69e0a3544b.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "travelers' info may be out",
+     "stat": "860,000",
+     "imageCredit": "Wikimedia Commons, via “Artificial intelligence”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_1c88d6083c8f.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "when you travel, you fill out forms online. this shows even those forms can leak.",
+     "imageCredit": "Wikimedia Commons, via “South Korea”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_1f47d52210de.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "computers vs. computers now. people are still finding out more.",
+     "imageCredit": "Wikimedia Commons, via “Artificial intelligence”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_9224b49093a1.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-26-d4395345",
+   "headline": "Pakistan shuts down Al Jazeera's office",
+   "category": "Politics and elections",
+   "date": "2026-12-26",
+   "developing": false,
+   "sources": [
+    {
+     "outlet": "Reuters via Al-Monitor",
+     "url": "https://www.al-monitor.com/originals/2026/12/pakistan-shuts-down-al-jazeera-operations-over-barrick-mine-attack-coverage"
+    },
+    {
+     "outlet": "The New York Times",
+     "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Pakistan",
+     "url": "https://en.wikipedia.org/wiki/Pakistan"
+    },
+    {
+     "outlet": "Wikipedia: Al Jazeera Media Network",
+     "url": "https://en.wikipedia.org/wiki/Al_Jazeera_Media_Network"
+    },
+    {
+     "outlet": "Wikipedia: Islamabad",
+     "url": "https://en.wikipedia.org/wiki/Islamabad"
+    },
+    {
+     "outlet": "Wikipedia: Government of Pakistan",
+     "url": "https://en.wikipedia.org/wiki/Government_of_Pakistan"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "pakistan just muted a news channel 📺",
+     "imageCredit": "Wikimedia Commons, via “Al Jazeera Media Network”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_55787dffd758.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "guards closed al jazeera's office in islamabad, pakistan's capital city.",
+     "imageCredit": "Wikimedia Commons, via “Islamabad”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_4d74194036fe.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "al jazeera is a big news group from qatar.",
+     "imageCredit": "Wikimedia Commons, via “Al Jazeera Media Network”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_8586b9723634.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "the fight? how it told the story of an attack on a mine project.",
+     "imageCredit": "Wikimedia Commons, via “Government of Pakistan”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_0cab94882890.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "people around the world tune in",
+     "stat": "430M+",
+     "imageCredit": "Wikimedia Commons, via “Al Jazeera Media Network”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_2ec519edf34d.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "news is how you find out what's going on. when it's blocked, people know less.",
+     "imageCredit": "Wikimedia Commons, via “Pakistan”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_4cb484d696aa.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "al jazeera reaches 150+ countries. the government just ordered pakistan off it.",
+     "imageCredit": "Wikimedia Commons, via “Islamabad”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_4d74194036fe.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-25-3a9c75b4",
+   "headline": "Uganda frees opposition leader, no charges",
+   "category": "Law and crime",
+   "date": "2026-12-25",
+   "developing": false,
+   "sources": [
+    {
+     "outlet": "Reuters",
+     "url": "https://www.reuters.com/world/africa/detained-former-ugandan-military-chief-opposition-leader-released-2026-12-25/"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Uganda",
+     "url": "https://en.wikipedia.org/wiki/Uganda"
+    },
+    {
+     "outlet": "Wikipedia: Uganda People's Defence Force",
+     "url": "https://en.wikipedia.org/wiki/Uganda_People's_Defence_Force"
+    },
+    {
+     "outlet": "Wikipedia: Alliance for National Transformation",
+     "url": "https://en.wikipedia.org/wiki/Alliance_for_National_Transformation"
+    },
+    {
+     "outlet": "Wikipedia: Mugisha Muntu",
+     "url": "https://en.wikipedia.org/wiki/Mugisha_Muntu"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "arrested, then let go with zero charges",
+     "imageCredit": "Wikimedia Commons, via “Mugisha Muntu”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_8f16db6db270.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "uganda's army let mugisha muntu, a man who wants to help lead the country, go.",
+     "imageCredit": "Wikimedia Commons, via “Uganda”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_b5c22357a46c.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "plot twist: muntu used to be a top army commander himself.",
+     "imageCredit": "Wikimedia Commons, via “Uganda People's Defence Force”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_9fe3885aaedd.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "the army grabbed him december 15, saying he put the country in danger.",
+     "imageCredit": "Wikimedia Commons, via “Uganda People's Defence Force”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_0fc06815c12a.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "charges against him",
+     "stat": "0",
+     "imageCredit": "Wikimedia Commons, via “Uganda”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_2dc2660c90db.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "no charges means nobody officially blamed him for a crime. like a trip to the principal for nothing.",
+     "imageCredit": "Wikimedia Commons, via “Uganda”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_b5c22357a46c.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "fun fact: his party is called ANT 🐜 he started it in 2019.",
+     "imageCredit": "Wikimedia Commons, via “Mugisha Muntu”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_8f16db6db270.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-24-db816c74",
+   "headline": "Court adds jail time for church leader",
+   "category": "Law and crime",
+   "date": "2026-12-24",
+   "developing": false,
+   "sources": [
+    {
+     "outlet": "Reuters",
+     "url": "https://www.reuters.com/world/asia-pacific/seoul-appeals-court-gives-2-years-4-months-jail-term-unification-church-leader-2026-12-24/"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Seoul High Court",
+     "url": "https://en.wikipedia.org/wiki/Seoul_High_Court"
+    },
+    {
+     "outlet": "Wikipedia: South Korea",
+     "url": "https://en.wikipedia.org/wiki/South_Korea"
+    },
+    {
+     "outlet": "Wikipedia: Unification Church",
+     "url": "https://en.wikipedia.org/wiki/Unification_Church"
+    },
+    {
+     "outlet": "Wikipedia: Hak Ja Han",
+     "url": "https://en.wikipedia.org/wiki/Hak_Ja_Han"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "her jail time just got longer, oops",
+     "imageCredit": "Wikimedia Commons, via “Hak Ja Han”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_b8d6361722c7.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "a big court in seoul made a church leader's jail time longer.",
+     "imageCredit": "Wikimedia Commons, via “Unification Church”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_90ba6acb0c48.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "hak ja han leads the unification church. followers call her 'true mother.'",
+     "imageCredit": "Wikimedia Commons, via “Unification Church”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_5efc9148c137.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "months, up from 2 years",
+     "stat": "28",
+     "imageCredit": "Wikimedia Commons, via “South Korea”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_1f47d52210de.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "it's for paying for favors, misusing money, and illegal gifts to politicians.",
+     "imageCredit": "Wikimedia Commons, via “Unification Church”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_47e5af1daee6.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "it shows even powerful people get in trouble for paying for favors, even with a president's team.",
+     "imageCredit": "Wikimedia Commons, via “South Korea”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_2f39c8e8f1c4.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "her church once held a giant group wedding at madison square garden.",
+     "imageCredit": "Wikimedia Commons, via “Unification Church”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_8382f98bd05c.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-25-bac6c6e2",
+   "headline": "Bushfire near Christchurch destroys homes",
+   "category": "Disasters and accidents",
+   "date": "2026-12-25",
+   "developing": true,
+   "sources": [
+    {
+     "outlet": "One News New Zealand",
+     "url": "https://www.1news.co.nz/2026/12/25/homes-destroyed-as-blaze-continues-to-burn-in-canterbury/"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: State of emergency",
+     "url": "https://en.wikipedia.org/wiki/State_of_emergency"
+    },
+    {
+     "outlet": "Wikipedia: Christchurch",
+     "url": "https://en.wikipedia.org/wiki/Christchurch"
+    },
+    {
+     "outlet": "Wikipedia: Selwyn District",
+     "url": "https://en.wikipedia.org/wiki/Selwyn_District"
+    },
+    {
+     "outlet": "Wikipedia: New Zealand",
+     "url": "https://en.wikipedia.org/wiki/New_Zealand"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "a big fire near christchurch",
+     "imageCredit": "Wikimedia Commons, via “Christchurch”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_68cb03a13078.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "a fire in the countryside is creeping toward a town called west melton.",
+     "imageCredit": "Wikimedia Commons, via “Selwyn District”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_6b40b997285d.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "hectares of land burned",
+     "stat": "2,300",
+     "imageCredit": "Wikimedia Commons, via “Christchurch”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_6f1e8b30e999.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "sadly, some families' homes have burned down.",
+     "imageCredit": "Wikimedia Commons, via “New Zealand”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_8862d4201398.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "christchurch is the biggest city on new zealand's south island.",
+     "imageCredit": "Wikimedia Commons, via “Christchurch”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_11ead31493e5.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "leaders called a 'state of emergency.' it lets them do extra things to keep people safe.",
+     "imageCredit": "Wikimedia Commons, via “State of emergency”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_b27072920fa3.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "the fire is still being watched. thinking of everyone there 🙏",
+     "imageCredit": "Wikimedia Commons, via “Selwyn District”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_6b40b997285d.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-25-cd97692c",
+   "headline": "Paraguay River hits record as floods hit",
+   "category": "Disasters and accidents",
+   "date": "2026-12-25",
+   "developing": true,
+   "sources": [
+    {
+     "outlet": "AFP",
+     "url": "https://www.afp.com/en/el-nino-rains-push-paraguay-river-record-high-storm-deaths-mount"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Paraguayan Army",
+     "url": "https://en.wikipedia.org/wiki/Paraguayan_Army"
+    },
+    {
+     "outlet": "Wikipedia: Paraguay",
+     "url": "https://en.wikipedia.org/wiki/Paraguay"
+    },
+    {
+     "outlet": "Wikipedia: Paraguay River",
+     "url": "https://en.wikipedia.org/wiki/Paraguay_River"
+    },
+    {
+     "outlet": "Wikipedia: Asunción",
+     "url": "https://en.wikipedia.org/wiki/Asunci%C3%B3n"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "paraguay's river rose higher than ever",
+     "imageCredit": "Wikimedia Commons, via “Paraguay River”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_489abac0a492.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "big storms and floods, linked to el niño weather, hit paraguay since december 8.",
+     "imageCredit": "Wikimedia Commons, via “Paraguay”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_200a8615db6c.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "an army leader shared sad news: at least 28 people have died 🕯️",
+     "imageCredit": "Wikimedia Commons, via “Paraguayan Army”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_121fbf131e94.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "river height in asunción, a record",
+     "stat": "9.02 m",
+     "imageCredit": "Wikimedia Commons, via “Asunción”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_31079d0dea04.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "asunción, the capital, sits right on this river. when the water rises, the city feels it.",
+     "imageCredit": "Wikimedia Commons, via “Paraguay River”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_489abac0a492.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "people are still counting the harm. thinking of paraguay 🙏",
+     "imageCredit": "Wikimedia Commons, via “Paraguay”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_200a8615db6c.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-24-4c9aa030",
+   "headline": "Dutch court bans Meta's smart glasses",
+   "category": "Law and crime",
+   "date": "2026-12-24",
+   "developing": false,
+   "sources": [
+    {
+     "outlet": "CNN",
+     "url": "https://edition.cnn.com/2026/12/24/europe/dutch-court-meta-smart-glasses-intl"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Amsterdam",
+     "url": "https://en.wikipedia.org/wiki/Amsterdam"
+    },
+    {
+     "outlet": "Wikipedia: Netherlands",
+     "url": "https://en.wikipedia.org/wiki/Netherlands"
+    },
+    {
+     "outlet": "Wikipedia: Meta smart glasses",
+     "url": "https://en.wikipedia.org/wiki/Meta_smart_glasses"
+    },
+    {
+     "outlet": "Wikipedia: Privacy concerns with Facebook",
+     "url": "https://en.wikipedia.org/wiki/Privacy_concerns_with_Facebook"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "no smart specs for the dutch 👓🚫",
+     "imageCredit": "Wikimedia Commons, via “Amsterdam”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_05ab310e2385.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "a court in amsterdam said: stop selling meta smart glasses here.",
+     "imageCredit": "Wikimedia Commons, via “Amsterdam”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_492e9fefacd3.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "a court is where judges decide what's fair. like a referee!",
+     "imageCredit": "Wikimedia Commons, via “Amsterdam”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_960ac7924f3e.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "these glasses can record. a tiny light shows when.",
+     "imageCredit": "Wikimedia Commons, via “Meta smart glasses”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_4cb40540ba93.jpg"
+    },
+    {
+     "kind": "reaction",
+     "text": "people worried that little light is small and easy to remove.",
+     "emoji": "🤔",
+     "imageCredit": "Wikimedia Commons, via “Amsterdam”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_edbbd7d7ba55.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "meta also can't use recordings of dutch people to teach its computer brain (AI).",
+     "imageCredit": "Wikimedia Commons, via “Netherlands”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_ccf06988e5fe.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "privacy means your life is your business. this court said that beats a cool gadget.",
+     "imageCredit": "Wikimedia Commons, via “Netherlands”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_d361d1609be0.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "one country said no. will others copy? everyone's watching 👀",
+     "imageCredit": "Wikimedia Commons, via “Amsterdam”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_e97207a4070d.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-24-68d71da7",
+   "headline": "1.1 million Singapore health records accessed",
+   "category": "Law and crime",
+   "date": "2026-12-24",
+   "developing": false,
+   "sources": [
+    {
+     "outlet": "CNA",
+     "url": "https://www.channelnewsasia.com/singapore/nhg-cybersecurity-incident-personal-data-synpaxe-6735791"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Singapore",
+     "url": "https://en.wikipedia.org/wiki/Singapore"
+    },
+    {
+     "outlet": "Wikipedia: NHG Health",
+     "url": "https://en.wikipedia.org/wiki/NHG_Health"
+    },
+    {
+     "outlet": "Wikipedia: National Registration Identity Card",
+     "url": "https://en.wikipedia.org/wiki/National_Registration_Identity_Card"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "1.1 million health files got peeked at",
+     "imageCredit": "Wikimedia Commons, via “Singapore”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_c5fdee95bf70.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "someone got into NHG Health's customer info without permission.",
+     "imageCredit": "Wikimedia Commons, via “NHG Health”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_e9eaeb213029.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "they saw names, contact details, and ID card numbers.",
+     "imageCredit": "Wikimedia Commons, via “National Registration Identity Card”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_7fe44f206b37.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "the IC is singapore's ID card. you get one around 15.",
+     "imageCredit": "Wikimedia Commons, via “National Registration Identity Card”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_6284735bee70.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "people's details were seen",
+     "stat": "1.1 million",
+     "imageCredit": "Wikimedia Commons, via “Singapore”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_0084d97c9fe2.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "your ID number is like a secret password for you. strangers shouldn't have it.",
+     "imageCredit": "Wikimedia Commons, via “Singapore”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_47902f8d2732.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "NHG Health looks after 1.5 million people. that's a lot of trust.",
+     "imageCredit": "Wikimedia Commons, via “Singapore”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_83f34923ce17.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-24-83e29405",
+   "headline": "Hong Kong activists get a second chance",
+   "category": "Law and crime",
+   "date": "2026-12-24",
+   "developing": true,
+   "sources": [
+    {
+     "outlet": "AFP",
+     "url": "https://www.afp.com/en/11-hong-kong-democracy-activists-cleared-appeal-convictions"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Hong Kong",
+     "url": "https://en.wikipedia.org/wiki/Hong_Kong"
+    },
+    {
+     "outlet": "Wikipedia: Hong Kong Court of Final Appeal",
+     "url": "https://en.wikipedia.org/wiki/Hong_Kong_Court_of_Final_Appeal"
+    },
+    {
+     "outlet": "Wikipedia: Pro-democracy camp (Hong Kong)",
+     "url": "https://en.wikipedia.org/wiki/Pro-democracy_camp_(Hong_Kong)"
+    },
+    {
+     "outlet": "Wikipedia: Inciting subversion of state power",
+     "url": "https://en.wikipedia.org/wiki/Inciting_subversion_of_state_power"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "hong kong's top court says: try again",
+     "imageCredit": "Wikimedia Commons, via “Hong Kong”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_36250eb4eb24.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "eleven people who want more voting power can ask judges to look again.",
+     "imageCredit": "Wikimedia Commons, via “Hong Kong Court of Final Appeal”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_a21125977882.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "pro-democracy means: they want everyone to vote for hong kong's leaders.",
+     "imageCredit": "Wikimedia Commons, via “Pro-democracy camp (Hong Kong)”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_f4f5d6cabc35.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "in 2020, they held an unofficial vote to pick who should run.",
+     "imageCredit": "Wikimedia Commons, via “Hong Kong”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_62f3f6c95aa7.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "in 2024, judges called that 'subversion': plotting against the government.",
+     "imageCredit": "Wikimedia Commons, via “Hong Kong Court of Final Appeal”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_7bbe429808dd.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "activists allowed to appeal",
+     "stat": "11",
+     "imageCredit": "Wikimedia Commons, via “Hong Kong Court of Final Appeal”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_f6b15fbcee4d.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "this is hong kong's very top court, the last stop. their final chance to be heard.",
+     "imageCredit": "Wikimedia Commons, via “Hong Kong”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_64670e4cabba.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "it's not a win yet. it's a 'we'll listen.'",
+     "imageCredit": "Wikimedia Commons, via “Hong Kong”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_4cf19340d791.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-23-56730072",
+   "headline": "Court blocks Atiku's ticket; party says no",
+   "category": "Politics and elections",
+   "date": "2026-12-23",
+   "developing": true,
+   "sources": [
+    {
+     "outlet": "AFP via France 24",
+     "url": "https://www.france24.com/en/live-news/20261223-nigeria-court-upholds-bar-on-opposition-presidential-hopeful-abubakar"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Nigeria",
+     "url": "https://en.wikipedia.org/wiki/Nigeria"
+    },
+    {
+     "outlet": "Wikipedia: Nigerian Courts of Appeal",
+     "url": "https://en.wikipedia.org/wiki/Nigerian_Courts_of_Appeal"
+    },
+    {
+     "outlet": "Wikipedia: African Democratic Congress",
+     "url": "https://en.wikipedia.org/wiki/African_Democratic_Congress"
+    },
+    {
+     "outlet": "Wikipedia: Vice President of Nigeria",
+     "url": "https://en.wikipedia.org/wiki/Vice_President_of_Nigeria"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "nigeria's election drama just got messier 🍿",
+     "imageCredit": "Wikimedia Commons, via “Nigeria”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_3d654e3fbdd6.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "a big court said atiku abubakar's party pick for 2027 doesn't count.",
+     "imageCredit": "Wikimedia Commons, via “Nigerian Courts of Appeal”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_7f51e196d8ac.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "atiku used to be vice president: the boss's number two.",
+     "imageCredit": "Wikimedia Commons, via “Vice President of Nigeria”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_045d2e0f5ebc.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "why? the party's grown-ups are fighting over who's in charge.",
+     "imageCredit": "Wikimedia Commons, via “Nigeria”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_e65f6bd33cdf.jpg"
+    },
+    {
+     "kind": "reaction",
+     "text": "the party says: nope, he's still our guy.",
+     "emoji": "🤨",
+     "imageCredit": "Wikimedia Commons, via “Nigeria”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_ae06f54bc9dd.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "people live in nigeria",
+     "stat": "242 million",
+     "imageCredit": "Wikimedia Commons, via “Nigeria”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_cceb66e6b2c7.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "nigeria has the most people in africa. who can run for president matters to millions.",
+     "imageCredit": "Wikimedia Commons, via “Nigeria”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_98bf2acfee49.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "so is he running or not? that fight isn't over.",
+     "imageCredit": "Wikimedia Commons, via “Nigerian Courts of Appeal”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_7f51e196d8ac.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-25-08480438",
+   "headline": "Bushfire brings emergency near Christchurch",
+   "category": "Disasters and accidents",
+   "date": "2026-12-25",
+   "developing": true,
+   "sources": [
+    {
+     "outlet": "One News New Zealand",
+     "url": "https://www.1news.co.nz/2026/12/25/homes-destroyed-as-blaze-continues-to-burn-in-canterbury/"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Christchurch",
+     "url": "https://en.wikipedia.org/wiki/Christchurch"
+    },
+    {
+     "outlet": "Wikipedia: Selwyn District",
+     "url": "https://en.wikipedia.org/wiki/Selwyn_District"
+    },
+    {
+     "outlet": "Wikipedia: New Zealand",
+     "url": "https://en.wikipedia.org/wiki/New_Zealand"
+    },
+    {
+     "outlet": "Wikipedia: West Melton, New Zealand",
+     "url": "https://en.wikipedia.org/wiki/West_Melton%2C_New_Zealand"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "a big fire near christchurch, new zealand",
+     "imageCredit": "Wikimedia Commons, via “Christchurch”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_68cb03a13078.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "a bushfire is burning in selwyn district, close to the town of west melton.",
+     "imageCredit": "Wikimedia Commons, via “Selwyn District”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_6b40b997285d.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "about 2,450 people live in west melton. some homes have burned.",
+     "imageCredit": "Wikimedia Commons, via “West Melton, New Zealand”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_cdb8bad1448d.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "hectares of land burned",
+     "stat": "2,300",
+     "imageCredit": "Wikimedia Commons, via “Selwyn District”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_6ad37cb5c691.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "leaders called a 'state of emergency': everyone works together, fast, to help.",
+     "imageCredit": "Wikimedia Commons, via “Christchurch”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_11ead31493e5.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "when a fire gets this big, helpers need extra power to keep people safe.",
+     "imageCredit": "Wikimedia Commons, via “Christchurch”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_6f1e8b30e999.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "people are still finding out how far it will go. 🙏",
+     "imageCredit": "Wikimedia Commons, via “Christchurch”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_e6608bad3caa.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-24-472bad86",
+   "headline": "Kinshasa floods: 115 dead, 12 missing",
+   "category": "Disasters and accidents",
+   "date": "2026-12-24",
+   "developing": true,
+   "sources": [
+    {
+     "outlet": "Xinhua",
+     "url": "https://english.news.cn/20261225/7b6a9830586d4c10b451ffe880f4228c/c.html"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Kinshasa",
+     "url": "https://en.wikipedia.org/wiki/Kinshasa"
+    },
+    {
+     "outlet": "Wikipedia: Democratic Republic of the Congo",
+     "url": "https://en.wikipedia.org/wiki/Democratic_Republic_of_the_Congo"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "sad news from kinshasa, in congo",
+     "imageCredit": "Wikimedia Commons, via “Kinshasa”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_313bdeb32f9f.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "for days, heavy flooding hit kinshasa, the biggest city in congo.",
+     "imageCredit": "Wikimedia Commons, via “Kinshasa”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_25781768ac17.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "people have died",
+     "stat": "115",
+     "imageCredit": "Wikimedia Commons, via “Kinshasa”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_a1af1172354d.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "12 more people are missing. people are still finding out what happened.",
+     "imageCredit": "Wikimedia Commons, via “Democratic Republic of the Congo”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_4e98a688ac56.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "kinshasa is huge: about 18.5 million people live there.",
+     "imageCredit": "Wikimedia Commons, via “Kinshasa”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_45f08b3a9224.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "in such a crowded city, floods can touch a lot of families at once.",
+     "imageCredit": "Wikimedia Commons, via “Kinshasa”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_006660641115.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "the numbers may still change. we're thinking of everyone there. 🕯️",
+     "imageCredit": "Wikimedia Commons, via “Kinshasa”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_313bdeb32f9f.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-23-870052dd",
+   "headline": "Kenya Is Officially Ebola-Free",
+   "category": "Health and environment",
+   "date": "2026-12-23",
+   "developing": false,
+   "sources": [
+    {
+     "outlet": "DW",
+     "url": "https://www.dw.com/en/kenya-ebola-outbreak-over-says-health-ministry/a-80283318"
+    },
+    {
+     "outlet": "Reuters",
+     "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/kenya-declares-end-ebola-outbreak-after-42-day-countdown-2026-12-23/"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Kenya",
+     "url": "https://en.wikipedia.org/wiki/Kenya"
+    },
+    {
+     "outlet": "Wikipedia: Ministry of Health (Kenya)",
+     "url": "https://en.wikipedia.org/wiki/Ministry_of_Health_(Kenya)"
+    },
+    {
+     "outlet": "Wikipedia: Ebola",
+     "url": "https://en.wikipedia.org/wiki/Ebola"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "kenya just kicked ebola out 👋",
+     "imageCredit": "Wikimedia Commons, via “Ebola”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_28504424cf1b.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "kenya's health team says no more ebola here. the country is ebola-free!",
+     "imageCredit": "Wikimedia Commons, via “Kenya”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_2207c1234aa4.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "ebola is a nasty sickness caused by a teeny tiny germ.",
+     "imageCredit": "Wikimedia Commons, via “Ebola”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_4f3ed4173fe1.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "it often starts with fever, sore throat, and achy muscles.",
+     "imageCredit": "Wikimedia Commons, via “Ebola”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_4ea91fe446d6.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "days with no new infections",
+     "stat": "42",
+     "imageCredit": "Wikimedia Commons, via “Ebola”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_7030b7808a83.jpg"
+    },
+    {
+     "kind": "reaction",
+     "text": "42 days in a row with nobody catching it. phew!",
+     "emoji": "🎉",
+     "imageCredit": "Wikimedia Commons, via “Kenya”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_22c5653e1eb0.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "sicknesses can travel. when one country stops one, everyone everywhere is a little safer.",
+     "imageCredit": "Wikimedia Commons, via “Ebola”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_950f11d0e640.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "kenya has over 54.2 million people. that's a lot of relief 😊",
+     "imageCredit": "Wikimedia Commons, via “Kenya”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_f0f221abb24c.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-23-39c4ee24",
+   "headline": "Chile Shuts Giant Mine Over Dirty Water",
+   "category": "Health and environment",
+   "date": "2026-12-23",
+   "developing": true,
+   "sources": [
+    {
+     "outlet": "AFP",
+     "url": "https://www.afp.com/en/chile-closes-anglo-american-mine-over-toxic-spill"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Chile",
+     "url": "https://en.wikipedia.org/wiki/Chile"
+    },
+    {
+     "outlet": "Wikipedia: Ministry of Mining (Chile)",
+     "url": "https://en.wikipedia.org/wiki/Ministry_of_Mining_(Chile)"
+    },
+    {
+     "outlet": "Wikipedia: Los Bronces mine",
+     "url": "https://en.wikipedia.org/wiki/Los_Bronces_mine"
+    },
+    {
+     "outlet": "Wikipedia: Acid mine drainage",
+     "url": "https://en.wikipedia.org/wiki/Acid_mine_drainage"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "a giant copper mine got grounded 😬",
+     "imageCredit": "Wikimedia Commons, via “Los Bronces mine”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_d3f9e3b22f20.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "the mine kept spilling sour, acidy water into a little stream.",
+     "imageCredit": "Wikimedia Commons, via “Acid mine drainage”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_62eaa59c2d51.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "that stream feeds the mapocho river and santiago's drinking water.",
+     "imageCredit": "Wikimedia Commons, via “Chile”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_0c9b9eb5b172.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "the mine sits way up high, 3,300 meters above the sea.",
+     "imageCredit": "Wikimedia Commons, via “Chile”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_94343ed32913.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "safety rules to fix first",
+     "stat": "4",
+     "imageCredit": "Wikimedia Commons, via “Ministry of Mining (Chile)”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_a85e0907a52a.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "the water in your glass needs to be clean. mines can't treat rivers like trash cans.",
+     "imageCredit": "Wikimedia Commons, via “Chile”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_67e992f33f0e.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "the mine stays shut until it finishes all its homework 📚",
+     "imageCredit": "Wikimedia Commons, via “Chile”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_dc9d9b641140.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-23-538ec9bc",
+   "headline": "Guyana's Catherine Pollard Becomes Temporary UN Boss",
+   "category": "International relations",
+   "date": "2026-12-23",
+   "developing": false,
+   "sources": [
+    {
+     "outlet": "Euronews",
+     "url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Catherine Pollard",
+     "url": "https://en.wikipedia.org/wiki/Catherine_Pollard"
+    },
+    {
+     "outlet": "Wikipedia: Guyana",
+     "url": "https://en.wikipedia.org/wiki/Guyana"
+    },
+    {
+     "outlet": "Wikipedia: Secretary-General of the United Nations",
+     "url": "https://en.wikipedia.org/wiki/Secretary-General_of_the_United_Nations"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "new UN boss just dropped (temporarily) 👀",
+     "imageCredit": "Wikimedia Commons, via “Catherine Pollard”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_1a4d789e506b.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "catherine pollard from guyana is now the boss of the UN, for a bit.",
+     "imageCredit": "Wikimedia Commons, via “Catherine Pollard”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_b9946040d642.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "the UN is like one giant club for 193 countries.",
+     "imageCredit": "Wikimedia Commons, via “Secretary-General of the United Nations”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_4880b18767ee.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "she's from guyana, home of super powerful kaieteur falls 🌊",
+     "imageCredit": "Wikimedia Commons, via “Guyana”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_2de59dead2bc.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "months as the caretaker boss",
+     "stat": "2",
+     "imageCredit": "Wikimedia Commons, via “Secretary-General of the United Nations”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_b41dc4a65553.jpg"
+    },
+    {
+     "kind": "reaction",
+     "text": "like a substitute teacher, but for the whole world",
+     "emoji": "😮",
+     "imageCredit": "Wikimedia Commons, via “Guyana”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_4807b6b78acb.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "when 193 countries need to work together, someone has to keep the meeting running. right now: her.",
+     "imageCredit": "Wikimedia Commons, via “Guyana”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_f285dc84a066.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "she's no rookie. she's held big UN jobs since 2015.",
+     "imageCredit": "Wikimedia Commons, via “Guyana”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_24370914a82d.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-23-285b77db",
+   "headline": "US and China Extend Trade Truce",
+   "category": "Business and economy",
+   "date": "2026-12-23",
+   "developing": false,
+   "sources": [
+    {
+     "outlet": "AFP",
+     "url": "https://www.afp.com/en/us-says-china-trade-truce-extended-until-july-10"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: President of the United States",
+     "url": "https://en.wikipedia.org/wiki/President_of_the_United_States"
+    },
+    {
+     "outlet": "Wikipedia: Donald Trump",
+     "url": "https://en.wikipedia.org/wiki/Donald_Trump"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "the US-china trade fight hit pause again ⏸️",
+     "imageCredit": "Wikimedia Commons, via “President of the United States”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_93cd3e0ad560.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "president trump says the US and china agreed to keep their truce going.",
+     "imageCredit": "Wikimedia Commons, via “Donald Trump”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_c76713e69bb1.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "a truce is a pinky promise to stop squabbling for now.",
+     "imageCredit": "Wikimedia Commons, via “President of the United States”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_a44baf8b616d.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "tariffs (extra fees on stuff from abroad) stay exactly the same.",
+     "imageCredit": "Wikimedia Commons, via “Donald Trump”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_c42799762bf3.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "more months of no new fighting",
+     "stat": "6",
+     "imageCredit": "Wikimedia Commons, via “Donald Trump”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_1fe4eb56b74a.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "when big countries argue about trade, prices in shops can wobble. a pause keeps things steady.",
+     "imageCredit": "Wikimedia Commons, via “President of the United States”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_56b7008ec9df.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "next check-in: july 10, 2027. mark your calendar 📅",
+     "imageCredit": "Wikimedia Commons, via “President of the United States”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_16b7be51aaa4.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-22-286773d4",
+   "headline": "Belgrade's Mayor Detained Over Corruption Claims",
+   "category": "Law and crime",
+   "date": "2026-12-22",
+   "developing": true,
+   "sources": [
+    {
+     "outlet": "AP",
+     "url": "https://apnews.com/article/serbia-corruption-arrests-belgrade-mayor-811ab89e1beb3c33eec36cf8ef1bbb23"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Serbia",
+     "url": "https://en.wikipedia.org/wiki/Serbia"
+    },
+    {
+     "outlet": "Wikipedia: Government of Serbia",
+     "url": "https://en.wikipedia.org/wiki/Government_of_Serbia"
+    },
+    {
+     "outlet": "Wikipedia: Mayor of Belgrade",
+     "url": "https://en.wikipedia.org/wiki/Mayor_of_Belgrade"
+    },
+    {
+     "outlet": "Wikipedia: Aleksandar Šapić",
+     "url": "https://en.wikipedia.org/wiki/Aleksandar_%C5%A0api%C4%87"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "water polo star to… detained mayor?! 😳",
+     "imageCredit": "Wikimedia Commons, via “Mayor of Belgrade”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_5e433daa25a4.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "serbia's officials held belgrade's mayor, aleksandar šapić. a mayor is a city's boss.",
+     "imageCredit": "Wikimedia Commons, via “Mayor of Belgrade”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_1c0a6979849e.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "they say he didn't fully share what stuff he owns.",
+     "imageCredit": "Wikimedia Commons, via “Mayor of Belgrade”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_b7ad57eb3ad3.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "they also say he gave false info after becoming mayor.",
+     "imageCredit": "Wikimedia Commons, via “Government of Serbia”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_bb347bb8f5fc.jpg"
+    },
+    {
+     "kind": "reaction",
+     "text": "big claims. people are still finding out what's true.",
+     "emoji": "🤔",
+     "imageCredit": "Wikimedia Commons, via “Serbia”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_4d6bb2f2a4f2.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "city bosses must be honest about what they own, so nobody can cheat using their power.",
+     "imageCredit": "Wikimedia Commons, via “Serbia”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_35cfc8d9ac4e.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "plot twist: before politics, he was a pro water polo player 🤽",
+     "imageCredit": "Wikimedia Commons, via “Aleksandar Šapić”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_ff7947c4efba.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-24-d925d901",
+   "headline": "Ex-Officer Sentenced for Entering China's Tokyo Embassy",
+   "category": "Law and crime",
+   "date": "2026-12-24",
+   "developing": false,
+   "sources": [
+    {
+     "outlet": "AFP via RFI",
+     "url": "https://www.rfi.fr/en/international-news/20261224-suspended-sentence-for-japanese-patriot-who-stormed-china-embassy"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Tokyo District Court",
+     "url": "https://en.wikipedia.org/wiki/Tokyo_District_Court"
+    },
+    {
+     "outlet": "Wikipedia: Japan Ground Self-Defense Force",
+     "url": "https://en.wikipedia.org/wiki/Japan_Ground_Self-Defense_Force"
+    },
+    {
+     "outlet": "Wikipedia: Penal system of Japan",
+     "url": "https://en.wikipedia.org/wiki/Penal_system_of_Japan"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "ex-army guy enters embassy. big mistake.",
+     "imageCredit": "Wikimedia Commons, via “Japan Ground Self-Defense Force”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_3abb79449305.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "a former japanese army officer went into china's embassy in tokyo without permission.",
+     "imageCredit": "Wikimedia Commons, via “Japan Ground Self-Defense Force”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_7ba33f85c60e.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "an embassy is like a country's own little house in another country.",
+     "imageCredit": "Wikimedia Commons, via “Japan Ground Self-Defense Force”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_88c2b03df969.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "he also threatened the diplomats there, the people who help countries get along.",
+     "imageCredit": "Wikimedia Commons, via “Japan Ground Self-Defense Force”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_a3feb553a95f.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "a tokyo court decided what his punishment would be.",
+     "imageCredit": "Wikimedia Commons, via “Tokyo District Court”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_21bed5ca96da.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "months of prison, put on pause",
+     "stat": "18",
+     "imageCredit": "Wikimedia Commons, via “Tokyo District Court”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_afe9fa9c1767.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "countries need their visitors kept safe so they can keep talking nicely to each other.",
+     "imageCredit": "Wikimedia Commons, via “Penal system of Japan”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_c6afb7a46719.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "if he stays out of trouble for 4 years, he skips prison.",
+     "imageCredit": "Wikimedia Commons, via “Penal system of Japan”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_2083827db5e6.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-23-dded2bf3",
+   "headline": "Saudi Arabia Sends Yemen $59.6 Million",
+   "category": "International relations",
+   "date": "2026-12-23",
+   "developing": false,
+   "sources": [
+    {
+     "outlet": "Al Arabiya",
+     "url": "https://english.alarabiya.net/News/middle-east/2026/12/23/saudi-arabia-provides-over-596-mln-in-fresh-budget-support-to-yemen"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://aje.news/uocksi?update=5271398"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Saudi Arabia",
+     "url": "https://en.wikipedia.org/wiki/Saudi_Arabia"
+    },
+    {
+     "outlet": "Wikipedia: United States dollar",
+     "url": "https://en.wikipedia.org/wiki/United_States_dollar"
+    },
+    {
+     "outlet": "Wikipedia: Saudi riyal",
+     "url": "https://en.wikipedia.org/wiki/Saudi_riyal"
+    },
+    {
+     "outlet": "Wikipedia: Yemen",
+     "url": "https://en.wikipedia.org/wiki/Yemen"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "saudi arabia just venmo'd yemen big time 💸",
+     "imageCredit": "Wikimedia Commons, via “United States dollar”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_2b72f47d4a8d.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "saudi arabia is giving money to yemen's government, yemen's president says.",
+     "imageCredit": "Wikimedia Commons, via “Saudi Arabia”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_fee718add568.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "sent to help yemen",
+     "stat": "$59.6M",
+     "imageCredit": "Wikimedia Commons, via “United States dollar”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_474a50f727f4.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "in saudi money, that's 224 million riyals.",
+     "imageCredit": "Wikimedia Commons, via “United States dollar”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_1cc1c19cedea.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "they're neighbors! saudi arabia sits right above yemen on the map.",
+     "imageCredit": "Wikimedia Commons, via “Yemen”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_5d27de139e9f.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "the money is for keeping yemen's economy steady, building things, and making government offices stronger.",
+     "imageCredit": "Wikimedia Commons, via “Saudi Arabia”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_db15e6694595.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "like sharing lunch money with a neighbor, plus lots of zeros",
+     "imageCredit": "Wikimedia Commons, via “Saudi Arabia”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_d97946299a84.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-22-b5a543d1",
+   "headline": "Serbia Factory Explosion Death Toll Rises",
+   "category": "Disasters and accidents",
+   "date": "2026-12-22",
+   "developing": true,
+   "sources": [
+    {
+     "outlet": "AA",
+     "url": "https://www.aa.com.tr/en/europe/death-toll-from-factory-explosions-in-serbia-rises-to-20/4167210"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Barič",
+     "url": "https://en.wikipedia.org/wiki/Bari%C4%8D"
+    },
+    {
+     "outlet": "Wikipedia: Belgrade",
+     "url": "https://en.wikipedia.org/wiki/Belgrade"
+    },
+    {
+     "outlet": "Wikipedia: Serbia",
+     "url": "https://en.wikipedia.org/wiki/Serbia"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "a sad update from serbia 🕯️",
+     "imageCredit": "Wikimedia Commons, via “Barič”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_9a02778fcb4e.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "earlier this month, explosions hit a factory that makes explosives in barič, serbia.",
+     "imageCredit": "Wikimedia Commons, via “Barič”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_6a07c64c6412.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "barič is a small town by the sava river, in belgrade.",
+     "imageCredit": "Wikimedia Commons, via “Barič”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_53078ac53c3a.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "some people who were hurt later died in the hospital.",
+     "imageCredit": "Wikimedia Commons, via “Belgrade”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_1e992b6fe026.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "people have now died",
+     "stat": "20",
+     "imageCredit": "Wikimedia Commons, via “Serbia”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_4d6bb2f2a4f2.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "when something this big happens, a whole town feels it. everyone in barič was told to leave.",
+     "imageCredit": "Wikimedia Commons, via “Belgrade”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_e9fe8ca60ddb.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "our thoughts are with barič. people are still learning more 🙏",
+     "imageCredit": "Wikimedia Commons, via “Belgrade”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_54ed998e7366.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-22-383d3938",
+   "headline": "SpaceX catches its whole giant rocket",
+   "category": "Science and technology",
+   "date": "2026-12-22",
+   "developing": false,
+   "sources": [
+    {
+     "outlet": "Space.com",
+     "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: SpaceX Starship",
+     "url": "https://en.wikipedia.org/wiki/SpaceX_Starship"
+    },
+    {
+     "outlet": "Wikipedia: Starship flight 16",
+     "url": "https://en.wikipedia.org/wiki/Starship_flight_16"
+    },
+    {
+     "outlet": "Wikipedia: Boca Chica (Texas)",
+     "url": "https://en.wikipedia.org/wiki/Boca_Chica_(Texas)"
+    },
+    {
+     "outlet": "Wikipedia: Spaceport",
+     "url": "https://en.wikipedia.org/wiki/Spaceport"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "spacex just caught the whole rocket 🤯",
+     "imageCredit": "Wikimedia Commons, via “SpaceX Starship”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_423e1a0f4140.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "spacex flew starship, a giant rocket, around earth and brought it back.",
+     "imageCredit": "Wikimedia Commons, via “SpaceX Starship”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_9c7d4fd3fe5a.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "the bottom half came back just 7 minutes after liftoff",
+     "imageCredit": "Wikimedia Commons, via “SpaceX Starship”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_3acd6e255a10.jpg"
+    },
+    {
+     "kind": "reaction",
+     "text": "a giant tower grabbed it, like a claw machine",
+     "emoji": "😳",
+     "imageCredit": "Wikimedia Commons, via “Spaceport”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_5bd130c3383c.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "laps around earth, top half",
+     "stat": "15",
+     "imageCredit": "Wikimedia Commons, via “SpaceX Starship”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_28956c8c8a2d.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "here's the thing: nobody ever caught both halves of a rocket this big.",
+     "imageCredit": "Wikimedia Commons, via “SpaceX Starship”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_9aaa57984ff3.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "a rocket you can fly again is like a lunchbox you keep, not one you toss.",
+     "imageCredit": "Wikimedia Commons, via “Spaceport”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_5bd130c3383c.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "flight 16, back home in boca chica, texas. first full catch!",
+     "imageCredit": "Wikimedia Commons, via “Boca Chica (Texas)”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_90c202acf267.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-22-1a0d1dec",
+   "headline": "Las Vegas is getting an NBA team",
+   "category": "Sports",
+   "date": "2026-12-22",
+   "developing": false,
+   "sources": [
+    {
+     "outlet": "AFP",
+     "url": "https://www.afp.com/en/nba-approves-las-vegas-expansion-franchise-tip-2029"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: National Basketball Association",
+     "url": "https://en.wikipedia.org/wiki/National_Basketball_Association"
+    },
+    {
+     "outlet": "Wikipedia: Las Vegas",
+     "url": "https://en.wikipedia.org/wiki/Las_Vegas"
+    },
+    {
+     "outlet": "Wikipedia: Nevada",
+     "url": "https://en.wikipedia.org/wiki/Nevada"
+    },
+    {
+     "outlet": "Wikipedia: Nancy Walton Laurie",
+     "url": "https://en.wikipedia.org/wiki/Nancy_Walton_Laurie"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "vegas just got its own nba team 🏀",
+     "imageCredit": "Wikimedia Commons, via “Las Vegas”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_09df83b218ec.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "the nba said yes: las vegas gets a brand-new basketball team.",
+     "imageCredit": "Wikimedia Commons, via “National Basketball Association”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_e81d55ef0ac1.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "the owners: nancy walton laurie and her husband bill",
+     "imageCredit": "Wikimedia Commons, via “Las Vegas”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_c26f9b925f6b.jpg"
+    },
+    {
+     "kind": "reaction",
+     "text": "nancy's family money comes from walmart. yes, that walmart.",
+     "emoji": "😮",
+     "imageCredit": "Wikimedia Commons, via “Las Vegas”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_9d32de61cab6.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "teams in the nba right now",
+     "stat": "30",
+     "imageCredit": "Wikimedia Commons, via “National Basketball Association”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_e3d6bc4055e0.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "your favorite players could someday play in vegas, a city famous for shows and fun.",
+     "imageCredit": "Wikimedia Commons, via “Las Vegas”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_02ca6568f151.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "but be patient: the first season is 2029–30.",
+     "imageCredit": "Wikimedia Commons, via “National Basketball Association”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_ac2312ae5ed1.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-22-67143fbb",
+   "headline": "Movie theaters hit $10 billion again",
+   "category": "Arts and culture",
+   "date": "2026-12-22",
+   "developing": true,
+   "sources": [
+    {
+     "outlet": "Axios",
+     "url": "https://www.axios.com/2026/12/22/hollywood-domestic-box-office-10-billion"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Rentrak",
+     "url": "https://en.wikipedia.org/wiki/Rentrak"
+    },
+    {
+     "outlet": "Wikipedia: List of highest-grossing films in the United States and Canada",
+     "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_films_in_the_United_States_and_Canada"
+    },
+    {
+     "outlet": "Wikipedia: COVID-19 pandemic",
+     "url": "https://en.wikipedia.org/wiki/COVID-19_pandemic"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "movie theaters are so back 🍿",
+     "imageCredit": "Wikimedia Commons, via “COVID-19 pandemic”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_65cd744b5b74.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "people in the us and canada are spending big on movie tickets again.",
+     "imageCredit": "Wikimedia Commons, via “COVID-19 pandemic”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_b11672a34339.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "in movie ticket money",
+     "stat": "$10 billion",
+     "imageCredit": "Wikimedia Commons, via “COVID-19 pandemic”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_acd9e4c5a0fe.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "here's the thing: that hasn't happened since 2019, before covid",
+     "imageCredit": "Wikimedia Commons, via “COVID-19 pandemic”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_147526c46b60.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "lots of people buying tickets again means the big movie theater party is back on.",
+     "imageCredit": "Wikimedia Commons, via “COVID-19 pandemic”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_6da32e3d01ca.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "rentrak, a company that counts this stuff, says so. grab popcorn 🍿",
+     "imageCredit": "Wikimedia Commons, via “COVID-19 pandemic”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_65cd744b5b74.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-22-182ee0a5",
+   "headline": "Kenya gets tough on doping suppliers",
+   "category": "Sports",
+   "date": "2026-12-22",
+   "developing": false,
+   "sources": [
+    {
+     "outlet": "AFP via RFI",
+     "url": "https://www.rfi.fr/en/sports/20261222-kenya-toughens-anti-doping-sanctions"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Kenya",
+     "url": "https://en.wikipedia.org/wiki/Kenya"
+    },
+    {
+     "outlet": "Wikipedia: President of Kenya",
+     "url": "https://en.wikipedia.org/wiki/President_of_Kenya"
+    },
+    {
+     "outlet": "Wikipedia: William Ruto",
+     "url": "https://en.wikipedia.org/wiki/William_Ruto"
+    },
+    {
+     "outlet": "Wikipedia: Doping in sport",
+     "url": "https://en.wikipedia.org/wiki/Doping_in_sport"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "kenya says no more cheat juice",
+     "imageCredit": "Wikimedia Commons, via “Kenya”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_2207c1234aa4.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "kenya's president, the boss of the country, signed a tougher rule against sports cheating.",
+     "imageCredit": "Wikimedia Commons, via “William Ruto”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_7161257062b2.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "doping means taking banned drugs to cheat in sports",
+     "imageCredit": "Wikimedia Commons, via “William Ruto”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_adc163f5dd3c.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "here's the thing: this rule goes after people who GIVE athletes the drugs.",
+     "imageCredit": "Wikimedia Commons, via “President of Kenya”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_12529322ec3a.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "fine at least, about $38,300",
+     "stat": "KSh 5 million",
+     "imageCredit": "Wikimedia Commons, via “President of Kenya”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_9931ba2feee7.jpg"
+    },
+    {
+     "kind": "reaction",
+     "text": "or at least five years in jail. or both!",
+     "emoji": "😬",
+     "imageCredit": "Wikimedia Commons, via “Kenya”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_22c5653e1eb0.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "so the races you cheer for stay fair, like a test where nobody sneaks cheat sheets.",
+     "imageCredit": "Wikimedia Commons, via “William Ruto”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_bed345b9cd37.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "selling cheats in kenya? the finish line might be jail 🏁",
+     "imageCredit": "Wikimedia Commons, via “Kenya”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_f0f221abb24c.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-23-70f37783",
+   "headline": "TV personality becomes Philippines vice president",
+   "category": "Politics and elections",
+   "date": "2026-12-23",
+   "developing": false,
+   "sources": [
+    {
+     "outlet": "Reuters",
+     "url": "https://www.reuters.com/world/asia-pacific/philippine-congress-approves-vicente-sotto-vice-president-2026-12-23/"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Philippines",
+     "url": "https://en.wikipedia.org/wiki/Philippines"
+    },
+    {
+     "outlet": "Wikipedia: Congress of the Philippines",
+     "url": "https://en.wikipedia.org/wiki/Congress_of_the_Philippines"
+    },
+    {
+     "outlet": "Wikipedia: Senate of the Philippines",
+     "url": "https://en.wikipedia.org/wiki/Senate_of_the_Philippines"
+    },
+    {
+     "outlet": "Wikipedia: Tito Sotto",
+     "url": "https://en.wikipedia.org/wiki/Tito_Sotto"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "tv star just became vice president 📺",
+     "imageCredit": "Wikimedia Commons, via “Tito Sotto”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_f504d3703c78.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "the philippines got a new vice president, the country's number-two boss: tito sotto.",
+     "imageCredit": "Wikimedia Commons, via “Congress of the Philippines”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_c3d51b6790d3.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "the old one, sara duterte, was removed after a trial by lawmakers",
+     "imageCredit": "Wikimedia Commons, via “Senate of the Philippines”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_dadd93225af4.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "here's the thing: lawmakers picked him, not voters. only the 2nd time ever.",
+     "imageCredit": "Wikimedia Commons, via “Congress of the Philippines”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_040370585820.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "islands in the philippines",
+     "stat": "7,641",
+     "imageCredit": "Wikimedia Commons, via “Philippines”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_176489eff9ae.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "it shows even top leaders can be put on trial and lose their job.",
+     "imageCredit": "Wikimedia Commons, via “Congress of the Philippines”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_b259b0041812.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "fun fact: he's the oldest person ever to get this job.",
+     "imageCredit": "Wikimedia Commons, via “Philippines”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_9c67e7054814.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-22-df28cd2b",
+   "headline": "Senegal gets a $2 billion IMF loan",
+   "category": "Business and economy",
+   "date": "2026-12-22",
+   "developing": false,
+   "sources": [
+    {
+     "outlet": "AFP via France 24",
+     "url": "https://www.france24.com/en/live-news/20261222-senegal-president-welcomes-2-billion-imf-bailout-loan"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: International Monetary Fund",
+     "url": "https://en.wikipedia.org/wiki/International_Monetary_Fund"
+    },
+    {
+     "outlet": "Wikipedia: United States dollar",
+     "url": "https://en.wikipedia.org/wiki/United_States_dollar"
+    },
+    {
+     "outlet": "Wikipedia: Senegal",
+     "url": "https://en.wikipedia.org/wiki/Senegal"
+    },
+    {
+     "outlet": "Wikipedia: Economy of Senegal",
+     "url": "https://en.wikipedia.org/wiki/Economy_of_Senegal"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "senegal just got a $2 billion lifeline",
+     "imageCredit": "Wikimedia Commons, via “United States dollar”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_2b72f47d4a8d.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "the imf, a big money helper for countries, is lending senegal $2 billion.",
+     "imageCredit": "Wikimedia Commons, via “International Monetary Fund”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_0ddbb170cde1.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "senegal sits at the far west edge of west africa",
+     "imageCredit": "Wikimedia Commons, via “Senegal”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_474e72368b5f.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "here's the thing: it doesn't come all at once. it's spread over three years.",
+     "imageCredit": "Wikimedia Commons, via “Economy of Senegal”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_58fc6277fe36.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "the first slice of the cake",
+     "stat": "$365.6 million",
+     "imageCredit": "Wikimedia Commons, via “United States dollar”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_474a50f727f4.jpg"
+    },
+    {
+     "kind": "reaction",
+     "text": "191 countries are in the imf club",
+     "emoji": "🤝",
+     "imageCredit": "Wikimedia Commons, via “International Monetary Fund”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_654321a5484a.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "the imf is like a friend lending you lunch money when your wallet is empty.",
+     "imageCredit": "Wikimedia Commons, via “United States dollar”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_1cc1c19cedea.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "next up: senegal, with fish, gold, oil and gas, gets back on track.",
+     "imageCredit": "Wikimedia Commons, via “International Monetary Fund”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_c9ad83ea98f9.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-22-72aa85a2",
+   "headline": "Australia's hackers mostly just want money",
+   "category": "Law and crime",
+   "date": "2026-12-22",
+   "developing": false,
+   "sources": [
+    {
+     "outlet": "AFP",
+     "url": "https://www.afp.com/en/australia-says-hacks-carried-out-opportunistic-criminals"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Australian Signals Directorate",
+     "url": "https://en.wikipedia.org/wiki/Australian_Signals_Directorate"
+    },
+    {
+     "outlet": "Wikipedia: Cyberattack",
+     "url": "https://en.wikipedia.org/wiki/Cyberattack"
+    },
+    {
+     "outlet": "Wikipedia: Australia",
+     "url": "https://en.wikipedia.org/wiki/Australia"
+    },
+    {
+     "outlet": "Wikipedia: Transnational organized crime",
+     "url": "https://en.wikipedia.org/wiki/Transnational_organized_crime"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "the hackers just wanted ur money 💸",
+     "imageCredit": "Wikimedia Commons, via “Cyberattack”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_1fb0981daa31.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "australia's cyber guards checked who broke into computers there in december.",
+     "imageCredit": "Wikimedia Commons, via “Australian Signals Directorate”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_3136e90874f3.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "a cyberattack is when someone breaks into computers without asking",
+     "imageCredit": "Wikimedia Commons, via “Cyberattack”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_5d93276a3b77.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "here's the thing: most weren't other countries' governments.",
+     "imageCredit": "Wikimedia Commons, via “Australian Signals Directorate”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_af47f83137ec.jpg"
+    },
+    {
+     "kind": "reaction",
+     "text": "they were criminal gangs from overseas, after money.",
+     "emoji": "🕵️",
+     "imageCredit": "Wikimedia Commons, via “Transnational organized crime”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_e6d8af87d174.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "it's like a lunch-money bully, not an army. they want cash, so guard your passwords.",
+     "imageCredit": "Wikimedia Commons, via “Cyberattack”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_3fc8eca0be78.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "lesson: bad guys online mostly want one thing. money 💰",
+     "imageCredit": "Wikimedia Commons, via “Australia”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_1821d640d310.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-22-922f2156",
+   "headline": "Deadly landslide hits Puno, Peru",
+   "category": "Disasters and accidents",
+   "date": "2026-12-22",
+   "developing": true,
+   "sources": [
+    {
+     "outlet": "BBC News",
+     "url": "https://www.bbc.com/news/articles/c8755641ylxeo"
+    },
+    {
+     "outlet": "UPI",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/22/1341797967657/"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Landslide",
+     "url": "https://en.wikipedia.org/wiki/Landslide"
+    },
+    {
+     "outlet": "Wikipedia: Department of Puno",
+     "url": "https://en.wikipedia.org/wiki/Department_of_Puno"
+    },
+    {
+     "outlet": "Wikipedia: Peru",
+     "url": "https://en.wikipedia.org/wiki/Peru"
+    },
+    {
+     "outlet": "Wikipedia: Department of Huancavelica",
+     "url": "https://en.wikipedia.org/wiki/Department_of_Huancavelica"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "sad news from peru 🕯️",
+     "imageCredit": "Wikimedia Commons, via “Peru”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_e4de146c7790.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "in puno, peru, a landslide sent mud and rocks sliding down.",
+     "imageCredit": "Wikimedia Commons, via “Department of Puno”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_5515ec8d4e09.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "people lost, at least",
+     "stat": "23",
+     "imageCredit": "Wikimedia Commons, via “Department of Puno”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_5cd48ef8e91b.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "some people are still missing. people are still finding out more.",
+     "imageCredit": "Wikimedia Commons, via “Landslide”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_f890f123873b.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "five days before, a mudslide in huancavelica killed at least 25",
+     "imageCredit": "Wikimedia Commons, via “Department of Huancavelica”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_1e2464a69a76.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "two disasters in five days means many families in peru are hurting and need help.",
+     "imageCredit": "Wikimedia Commons, via “Landslide”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_416d051dc1b8.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "🙏 sending kind thoughts to families in puno and huancavelica.",
+     "imageCredit": "Wikimedia Commons, via “Department of Puno”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_8180751fec52.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-21-fb2422f9",
+   "headline": "Giant tower catches SpaceX's Starship booster",
+   "category": "Science and technology",
+   "date": "2026-12-21",
+   "developing": true,
+   "sources": [
+    {
+     "outlet": "Space.com",
+     "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: SpaceX Starship",
+     "url": "https://en.wikipedia.org/wiki/SpaceX_Starship"
+    },
+    {
+     "outlet": "Wikipedia: Starship flight 16",
+     "url": "https://en.wikipedia.org/wiki/Starship_flight_16"
+    },
+    {
+     "outlet": "Wikipedia: Boca Chica (Texas)",
+     "url": "https://en.wikipedia.org/wiki/Boca_Chica_(Texas)"
+    },
+    {
+     "outlet": "Wikipedia: Spaceport",
+     "url": "https://en.wikipedia.org/wiki/Spaceport"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "a giant tower just caught a rocket",
+     "imageCredit": "Wikimedia Commons, via “SpaceX Starship”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_423e1a0f4140.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "SpaceX launched its huge Starship rocket from Texas. it's flight number 16!",
+     "imageCredit": "Wikimedia Commons, via “SpaceX Starship”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_9c7d4fd3fe5a.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "it has two parts: a big booster below, a ship on top",
+     "imageCredit": "Wikimedia Commons, via “SpaceX Starship”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_9aaa57984ff3.jpg"
+    },
+    {
+     "kind": "reaction",
+     "text": "the bottom part flew back home and got caught",
+     "emoji": "🤯",
+     "imageCredit": "Wikimedia Commons, via “Spaceport”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_5bd130c3383c.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "minutes from launch to catch",
+     "stat": "7",
+     "imageCredit": "Wikimedia Commons, via “SpaceX Starship”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_3acd6e255a10.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "a rocket you can catch and use again is like a lunchbox, not a paper bag.",
+     "imageCredit": "Wikimedia Commons, via “SpaceX Starship”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_28956c8c8a2d.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "next up: catching the top part after 15 laps around Earth",
+     "imageCredit": "Wikimedia Commons, via “Boca Chica (Texas)”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_90c202acf267.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-20-35678b7e",
+   "headline": "Iran bans GTA VI, joining Iraq",
+   "category": "Arts and culture",
+   "date": "2026-12-20",
+   "developing": false,
+   "sources": [
+    {
+     "outlet": "CNN",
+     "url": "https://www.cnn.com/2026/12/20/middleeast/iran-gta-vi-ban-intl"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Iran Computer and Video Games Foundation",
+     "url": "https://en.wikipedia.org/wiki/Iran_Computer_and_Video_Games_Foundation"
+    },
+    {
+     "outlet": "Wikipedia: Iran",
+     "url": "https://en.wikipedia.org/wiki/Iran"
+    },
+    {
+     "outlet": "Wikipedia: Video games in the United States",
+     "url": "https://en.wikipedia.org/wiki/Video_games_in_the_United_States"
+    },
+    {
+     "outlet": "Wikipedia: Grand Theft Auto VI",
+     "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "iran said nope to gta 6",
+     "imageCredit": "Wikimedia Commons, via “Video games in the United States”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_b560139a4fda.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "Iran's video game rule-keepers just banned selling Grand Theft Auto VI.",
+     "imageCredit": "Wikimedia Commons, via “Video games in the United States”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_73f508c25120.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "the game happens in Leonida, a pretend place based on Florida",
+     "imageCredit": "Wikimedia Commons, via “Video games in the United States”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_fc7f0157c920.jpg"
+    },
+    {
+     "kind": "reaction",
+     "text": "Iraq already said no too. that's two countries now.",
+     "emoji": "🙅",
+     "imageCredit": "Wikimedia Commons, via “Iran”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_8a0d425fc6a4.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "people live in Iran",
+     "stat": "92M+",
+     "imageCredit": "Wikimedia Commons, via “Iran”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_70732c297524.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "the same game can be fine in one country and banned in the next, like house rules.",
+     "imageCredit": "Wikimedia Commons, via “Video games in the United States”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_36b5ac6cea6e.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "the last main GTA game came out way back in 2013!",
+     "imageCredit": "Wikimedia Commons, via “Video games in the United States”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_569f499b57ed.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-21-e10e0622",
+   "headline": "Big group quits Malaysia's unity government",
+   "category": "Politics and elections",
+   "date": "2026-12-21",
+   "developing": true,
+   "sources": [
+    {
+     "outlet": "The Jakarta Post",
+     "url": "https://www.thejakartapost.com/world/2026/12/21/barisan-nasional-coalition-withdraws-support-for-pm-anwar-ministers-to-resign"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Malaysia",
+     "url": "https://en.wikipedia.org/wiki/Malaysia"
+    },
+    {
+     "outlet": "Wikipedia: Barisan Nasional",
+     "url": "https://en.wikipedia.org/wiki/Barisan_Nasional"
+    },
+    {
+     "outlet": "Wikipedia: National unity government",
+     "url": "https://en.wikipedia.org/wiki/National_unity_government"
+    },
+    {
+     "outlet": "Wikipedia: Anwar Ibrahim",
+     "url": "https://en.wikipedia.org/wiki/Anwar_Ibrahim"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "malaysia's big team-up just broke up",
+     "imageCredit": "Wikimedia Commons, via “Anwar Ibrahim”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_a6d622cc92a5.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "in Malaysia, a big group called BN stopped helping the government.",
+     "imageCredit": "Wikimedia Commons, via “Barisan Nasional”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_3536d77f7b3c.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "Anwar Ibrahim is the prime minister, the boss of the country",
+     "imageCredit": "Wikimedia Commons, via “Malaysia”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_973f46dce85d.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "all BN people on the boss's top team will quit their jobs.",
+     "imageCredit": "Wikimedia Commons, via “Barisan Nasional”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_79cf261aaa8c.jpg"
+    },
+    {
+     "kind": "reaction",
+     "text": "BN says Anwar planned to remove its leader, Zahid",
+     "emoji": "😬",
+     "imageCredit": "Wikimedia Commons, via “Barisan Nasional”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_27838cabee6e.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "seats BN has in parliament",
+     "stat": "30",
+     "imageCredit": "Wikimedia Commons, via “Barisan Nasional”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_44e5bb32e072.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "a unity government is like friends sharing one lunch table. when one group leaves, the table empties.",
+     "imageCredit": "Wikimedia Commons, via “Malaysia”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_e1bcd78bb968.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "that plan isn't proven. people are still finding out.",
+     "imageCredit": "Wikimedia Commons, via “Malaysia”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_2c2f849132f9.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-21-bc0082a6",
+   "headline": "Two polar bears drift to Iceland",
+   "category": "Health and environment",
+   "date": "2026-12-21",
+   "developing": false,
+   "sources": [
+    {
+     "outlet": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Polar bear",
+     "url": "https://en.wikipedia.org/wiki/Polar_bear"
+    },
+    {
+     "outlet": "Wikipedia: Iceland",
+     "url": "https://en.wikipedia.org/wiki/Iceland"
+    },
+    {
+     "outlet": "Wikipedia: Icelandic Police",
+     "url": "https://en.wikipedia.org/wiki/Icelandic_Police"
+    },
+    {
+     "outlet": "Wikipedia: Icelandic Coast Guard",
+     "url": "https://en.wikipedia.org/wiki/Icelandic_Coast_Guard"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "two polar bears floated to iceland",
+     "imageCredit": "Wikimedia Commons, via “Polar bear”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_cb2f595223f5.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "two polar bears showed up in Iceland, where polar bears don't normally live.",
+     "imageCredit": "Wikimedia Commons, via “Iceland”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_41390672692d.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "people think they rode a big ice chunk from Greenland",
+     "imageCredit": "Wikimedia Commons, via “Polar bear”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_717a757ec47d.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "a big male can weigh",
+     "stat": "800 kg",
+     "imageCredit": "Wikimedia Commons, via “Polar bear”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_5aa2ae477eeb.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "police and the coast guard searched for them for hours.",
+     "imageCredit": "Wikimedia Commons, via “Icelandic Coast Guard”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_4d6ab2898136.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "in the end, both bears were shot dead.",
+     "imageCredit": "Wikimedia Commons, via “Polar bear”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_3a66a872d34a.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "it shows sea ice can carry big wild animals far away from their home.",
+     "imageCredit": "Wikimedia Commons, via “Iceland”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_5f0048bda524.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "a sad end to a very long trip 🕯️",
+     "imageCredit": "Wikimedia Commons, via “Iceland”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_41390672692d.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-21-6d5a077d",
+   "headline": "Gold mine collapse in Sudan kills 43",
+   "category": "Disasters and accidents",
+   "date": "2026-12-21",
+   "developing": false,
+   "sources": [
+    {
+     "outlet": "Middle East Monitor",
+     "url": "https://www.middleeastmonitor.com/20261222-gold-mine-collapse-kills-43-injures-47-in-eastern-sudan/"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Gold mining",
+     "url": "https://en.wikipedia.org/wiki/Gold_mining"
+    },
+    {
+     "outlet": "Wikipedia: Mining accident",
+     "url": "https://en.wikipedia.org/wiki/Mining_accident"
+    },
+    {
+     "outlet": "Wikipedia: Nahr Atbara District",
+     "url": "https://en.wikipedia.org/wiki/Nahr_Atbara_District"
+    },
+    {
+     "outlet": "Wikipedia: Kassala State",
+     "url": "https://en.wikipedia.org/wiki/Kassala_State"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "a very sad day at a gold mine",
+     "imageCredit": "Wikimedia Commons, via “Gold mining”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_5593df9f2413.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "a gold mine fell in on people in Kassala State, Sudan.",
+     "imageCredit": "Wikimedia Commons, via “Kassala State”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_39a245823a3c.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "a mine is a deep hole where people dig for gold",
+     "imageCredit": "Wikimedia Commons, via “Gold mining”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_0e4762adda98.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "people lost their lives",
+     "stat": "43",
+     "imageCredit": "Wikimedia Commons, via “Gold mining”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_2aad966185f4.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "47 more people were hurt.",
+     "imageCredit": "Wikimedia Commons, via “Mining accident”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_cd389234d5f6.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "digging under the ground is risky work. thousands of miners die in accidents each year.",
+     "imageCredit": "Wikimedia Commons, via “Gold mining”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_88c676fea690.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "we're thinking of the miners and their families 🙏",
+     "imageCredit": "Wikimedia Commons, via “Mining accident”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_67c0cc3f6f8b.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-21-23d59e3f",
+   "headline": "Weekend floods kill 19 in Ecuador",
+   "category": "Disasters and accidents",
+   "date": "2026-12-21",
+   "developing": false,
+   "sources": [
+    {
+     "outlet": "BBC News",
+     "url": "https://www.bbc.com/news/articles/c8y5542lpp35o"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: San Vicente, Ecuador",
+     "url": "https://en.wikipedia.org/wiki/San_Vicente%2C_Ecuador"
+    },
+    {
+     "outlet": "Wikipedia: Manabí Province",
+     "url": "https://en.wikipedia.org/wiki/Manab%C3%AD_Province"
+    },
+    {
+     "outlet": "Wikipedia: Ecuador",
+     "url": "https://en.wikipedia.org/wiki/Ecuador"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "a sad weekend of floods in Ecuador",
+     "imageCredit": "Wikimedia Commons, via “San Vicente, Ecuador”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_b87c0538aefc.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "over the weekend, floods hit San Vicente, a town in Ecuador.",
+     "imageCredit": "Wikimedia Commons, via “San Vicente, Ecuador”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_830bfa6507df.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "Ecuador is a country in South America, by the Pacific Ocean",
+     "imageCredit": "Wikimedia Commons, via “Ecuador”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_cd63695c096a.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "people died in the floods",
+     "stat": "19",
+     "imageCredit": "Wikimedia Commons, via “Manabí Province”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_3454fb903222.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "five of them were children.",
+     "imageCredit": "Wikimedia Commons, via “Manabí Province”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_9e771bcd833d.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "families in San Vicente are hurting. sad news far away still happens to real people.",
+     "imageCredit": "Wikimedia Commons, via “Ecuador”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_02e88e5bf8d6.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "sending kind thoughts to San Vicente 🕯️",
+     "imageCredit": "Wikimedia Commons, via “Ecuador”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_c9dbc0e8578d.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-20-83c0d116",
+   "headline": "Iran bans GTA VI, joining Iraq",
+   "category": "Arts and culture",
+   "date": "2026-12-20",
+   "developing": false,
+   "sources": [
+    {
+     "outlet": "CNN",
+     "url": "https://www.cnn.com/2026/12/20/middleeast/iran-gta-vi-ban-intl"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Iran Computer and Video Games Foundation",
+     "url": "https://en.wikipedia.org/wiki/Iran_Computer_and_Video_Games_Foundation"
+    },
+    {
+     "outlet": "Wikipedia: Iran",
+     "url": "https://en.wikipedia.org/wiki/Iran"
+    },
+    {
+     "outlet": "Wikipedia: Grand Theft Auto VI",
+     "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI"
+    },
+    {
+     "outlet": "Wikipedia: Iraq",
+     "url": "https://en.wikipedia.org/wiki/Iraq"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "gta vi just got grounded in iran",
+     "imageCredit": "Wikimedia Commons, via “Grand Theft Auto VI”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_eb470c30c7b7.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "iran says nobody there can buy the new grand theft auto game.",
+     "imageCredit": "Wikimedia Commons, via “Iran”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_8a0d425fc6a4.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "the group in charge of iran's video games made the rule.",
+     "imageCredit": "Wikimedia Commons, via “Iran”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_52cda324565b.jpg"
+    },
+    {
+     "kind": "reaction",
+     "text": "and iraq, right next door, already said no too.",
+     "emoji": "😬",
+     "imageCredit": "Wikimedia Commons, via “Iraq”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_82665b113607.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "people live in iran",
+     "stat": "92M+",
+     "imageCredit": "Wikimedia Commons, via “Iran”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_4e22f2076e4a.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "same game, same shelf, but where you live decides if you can buy it.",
+     "imageCredit": "Wikimedia Commons, via “Iran”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_70732c297524.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "it's game number eight, set in pretend florida called leonida.",
+     "imageCredit": "Wikimedia Commons, via “Iran”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_82f3496bc828.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-20-382dee67",
+   "headline": "17 Bangladeshi banks pause online banking",
+   "category": "Law and crime",
+   "date": "2026-12-20",
+   "developing": true,
+   "sources": [
+    {
+     "outlet": "The Financial Express",
+     "url": "https://thefinancialexpress.com.bd/national/tk-1m-disappears-from-bdbl-account-amid-cyber-scare"
+    },
+    {
+     "outlet": "The Daily Star",
+     "url": "https://www.thedailystar.net/news/technology/news/cyber-threats-put-banks-alert-4365536"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Banking in Bangladesh",
+     "url": "https://en.wikipedia.org/wiki/Banking_in_Bangladesh"
+    },
+    {
+     "outlet": "Wikipedia: Digital banking",
+     "url": "https://en.wikipedia.org/wiki/Digital_banking"
+    },
+    {
+     "outlet": "Wikipedia: Cyberattack",
+     "url": "https://en.wikipedia.org/wiki/Cyberattack"
+    },
+    {
+     "outlet": "Wikipedia: Bangladeshi taka",
+     "url": "https://en.wikipedia.org/wiki/Bangladeshi_taka"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "17 banks just hit the pause button",
+     "imageCredit": "Wikimedia Commons, via “Cyberattack”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_1fb0981daa31.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "in bangladesh, at least 17 banks switched off banking on phones and computers.",
+     "imageCredit": "Wikimedia Commons, via “Digital banking”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_05918841173e.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "why? reports say sneaky attackers broke into three banks' computers.",
+     "imageCredit": "Wikimedia Commons, via “Banking in Bangladesh”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_9a57b54595a5.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "lost by one bank",
+     "stat": "$10,400",
+     "imageCredit": "Wikimedia Commons, via “Bangladeshi taka”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_128553efd714.jpg"
+    },
+    {
+     "kind": "reaction",
+     "text": "officials say ai computer helpers were used in some attacks.",
+     "emoji": "🤖",
+     "imageCredit": "Wikimedia Commons, via “Cyberattack”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_5d93276a3b77.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "it's like locking your lunchbox after a snack thief: safer, but nobody gets lunch.",
+     "imageCredit": "Wikimedia Commons, via “Banking in Bangladesh”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_f3e357881f83.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "people are still finding out how big this gets.",
+     "imageCredit": "Wikimedia Commons, via “Cyberattack”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_a2616c07cfd9.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-21-828fea4e",
+   "headline": "Philippines picks new VP after Duterte ousted",
+   "category": "Politics and elections",
+   "date": "2026-12-21",
+   "developing": false,
+   "sources": [
+    {
+     "outlet": "Rappler",
+     "url": "https://www.rappler.com/philippines/marcos-picks-vicente-tito-sotto-vice-president/"
+    },
+    {
+     "outlet": "Reuters",
+     "url": "https://www.reuters.com/world/asia-pacific/philippines-marcos-nominates-vicente-sotto-vice-president-2026-12-21/"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Philippines",
+     "url": "https://en.wikipedia.org/wiki/Philippines"
+    },
+    {
+     "outlet": "Wikipedia: President of the Philippines",
+     "url": "https://en.wikipedia.org/wiki/President_of_the_Philippines"
+    },
+    {
+     "outlet": "Wikipedia: Bongbong Marcos",
+     "url": "https://en.wikipedia.org/wiki/Bongbong_Marcos"
+    },
+    {
+     "outlet": "Wikipedia: Senate of the Philippines",
+     "url": "https://en.wikipedia.org/wiki/Senate_of_the_Philippines"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "the philippines needs a new vice boss",
+     "imageCredit": "Wikimedia Commons, via “Philippines”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_176489eff9ae.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "sara duterte, the country's vice president, got removed from her job.",
+     "imageCredit": "Wikimedia Commons, via “President of the Philippines”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_69eb7944c3ad.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "why? she had lots of money nobody could explain.",
+     "imageCredit": "Wikimedia Commons, via “Philippines”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_277e697d37cb.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "grown-ups held a special trial called impeachment. she was found guilty.",
+     "imageCredit": "Wikimedia Commons, via “Philippines”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_9c67e7054814.jpg"
+    },
+    {
+     "kind": "reaction",
+     "text": "now president bongbong marcos picked who should replace her.",
+     "emoji": "👀",
+     "imageCredit": "Wikimedia Commons, via “Bongbong Marcos”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_4cd587235f51.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "his pick: tito sotto, a top leader in the senate, 24 lawmakers.",
+     "imageCredit": "Wikimedia Commons, via “Senate of the Philippines”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_dadd93225af4.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "if leaders can't explain where their money came from, they can lose their job.",
+     "imageCredit": "Wikimedia Commons, via “President of the Philippines”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_2f3e6584cb6f.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "so what's next? tito sotto could be the new number two.",
+     "imageCredit": "Wikimedia Commons, via “Philippines”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_f026effae2ce.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-21-93895de7",
+   "headline": "Libya's Haftar hands power to his son",
+   "category": "Politics and elections",
+   "date": "2026-12-21",
+   "developing": false,
+   "sources": [
+    {
+     "outlet": "Reuters",
+     "url": "https://www.reuters.com/world/africa/libyas-khalifa-haftar-cements-family-rule-east-with-handover-son-2026-12-21/"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Libyan Arab Armed Forces",
+     "url": "https://en.wikipedia.org/wiki/Libyan_Arab_Armed_Forces"
+    },
+    {
+     "outlet": "Wikipedia: Khalifa Haftar",
+     "url": "https://en.wikipedia.org/wiki/Khalifa_Haftar"
+    },
+    {
+     "outlet": "Wikipedia: Saddam Haftar",
+     "url": "https://en.wikipedia.org/wiki/Saddam_Haftar"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "dad just handed his son the keys",
+     "imageCredit": "Wikimedia Commons, via “Khalifa Haftar”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_07a3e42b3fe2.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "khalifa haftar, the army boss of eastern libya, gave his power to his son.",
+     "imageCredit": "Wikimedia Commons, via “Khalifa Haftar”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_fd323e3973e5.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "meet saddam haftar. he already led the army's ground soldiers.",
+     "imageCredit": "Wikimedia Commons, via “Saddam Haftar”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_c21af0183688.jpg"
+    },
+    {
+     "kind": "reaction",
+     "text": "lots of people already guessed he'd be next.",
+     "emoji": "🤔",
+     "imageCredit": "Wikimedia Commons, via “Khalifa Haftar”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_34a080dd266b.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "here's the thing: libya has rival groups that each say they're in charge.",
+     "imageCredit": "Wikimedia Commons, via “Libyan Arab Armed Forces”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_ba114c539db4.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "dad's been eastern libya's boss since",
+     "stat": "2017",
+     "imageCredit": "Wikimedia Commons, via “Libyan Arab Armed Forces”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_193b3f5d2689.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "when a parent passes power to their kid, it's like a family business, for a whole region.",
+     "imageCredit": "Wikimedia Commons, via “Khalifa Haftar”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_4ea23672cde3.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "saddam already travels the world meeting leaders. now he's the boss.",
+     "imageCredit": "Wikimedia Commons, via “Khalifa Haftar”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_fd323e3973e5.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  }
+ ]
+}
