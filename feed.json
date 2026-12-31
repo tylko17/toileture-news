@@ -1,0 +1,3238 @@
+{
+ "generated": "2026-12-31T06:14:08",
+ "stories": [
+  {
+   "id": "local-2026-12-30-7093fa3f",
+   "headline": "Venezuela Gets a Floating Power Plant",
+   "category": "Business and economy",
+   "date": "2026-12-30",
+   "developing": false,
+   "sources": [
+    {
+     "outlet": "Turkish Minute",
+     "url": "https://www.turkishminute.com/2026/12/30/turkish-energy-company-sends-first-floating-power-plant-to-venezuela/"
+    },
+    {
+     "outlet": "Bloomberg News",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-29/turkey-s-karpowership-deploys-first-power-barge-in-venezuela"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Barge",
+     "url": "https://en.wikipedia.org/wiki/Barge"
+    },
+    {
+     "outlet": "Wikipedia: Powership",
+     "url": "https://en.wikipedia.org/wiki/Powership"
+    },
+    {
+     "outlet": "Wikipedia: Power station",
+     "url": "https://en.wikipedia.org/wiki/Power_station"
+    },
+    {
+     "outlet": "Wikipedia: Energy in Turkey",
+     "url": "https://en.wikipedia.org/wiki/Energy_in_Turkey"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "venezuela ordered a power plant… by boat 🚢",
+     "imageCredit": "Wikimedia Commons, via “Powership”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_c2ce20baa1af.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "a floating power plant from turkey just sailed into lake maracaibo, venezuela.",
+     "imageCredit": "Wikimedia Commons, via “Powership”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_cb67a4bf18ca.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "a power plant makes electricity. this one rides on water!",
+     "imageCredit": "Wikimedia Commons, via “Power station”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_a32ac9cd60b9.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "here's the thing: venezuela's lights go out every day. sometimes everywhere at once.",
+     "imageCredit": "Wikimedia Commons, via “Barge”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_cc415208e80b.jpg"
+    },
+    {
+     "kind": "reaction",
+     "text": "big lights-out days hit the whole country in 2019 and 2024.",
+     "emoji": "💡",
+     "imageCredit": "Wikimedia Commons, via “Barge”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_ea404d116aef.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "floating power plants coming",
+     "stat": "2",
+     "imageCredit": "Wikimedia Commons, via “Energy in Turkey”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_7be2619f99e7.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "it plugs into the grid, the giant web of wires that brings power to every lamp and fridge.",
+     "imageCredit": "Wikimedia Commons, via “Barge”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_9f8d8e5a483a.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "the barge, filiz sultan, starts sending power in one week ⚡",
+     "imageCredit": "Wikimedia Commons, via “Barge”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_7cb58fa91c52.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-31-3ad4e9d0",
+   "headline": "Bangladesh Shuts a Bank for the First Time",
+   "category": "Business and economy",
+   "date": "2026-12-31",
+   "developing": false,
+   "sources": [
+    {
+     "outlet": "The Daily Star",
+     "url": "https://www.thedailystar.net/business/news/bangladesh-bank-liquidate-padma-bank-4374446"
+    },
+    {
+     "outlet": "bdnews24",
+     "url": "https://bdnews24.com/business/aty6841w1s"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Bangladesh Bank",
+     "url": "https://en.wikipedia.org/wiki/Bangladesh_Bank"
+    },
+    {
+     "outlet": "Wikipedia: Liquidation",
+     "url": "https://en.wikipedia.org/wiki/Liquidation"
+    },
+    {
+     "outlet": "Wikipedia: Padma Bank",
+     "url": "https://en.wikipedia.org/wiki/Padma_Bank"
+    },
+    {
+     "outlet": "Wikipedia: Non-performing loan",
+     "url": "https://en.wikipedia.org/wiki/Non-performing_loan"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "a bank lent money. nobody paid back.",
+     "imageCredit": "Wikimedia Commons, via “Padma Bank”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_84e0ab1c1eac.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "the bank that makes bangladesh's money is closing padma bank forever.",
+     "imageCredit": "Wikimedia Commons, via “Bangladesh Bank”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_73066d5a811a.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "of its loans went bad",
+     "stat": "~89%",
+     "imageCredit": "Wikimedia Commons, via “Liquidation”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_2de11684028f.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "imagine lending lunch money to 10 friends… and almost 9 never pay you back.",
+     "imageCredit": "Wikimedia Commons, via “Bangladesh Bank”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_a796b90796ae.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "it had trouble before. in 2019 it even got a new name.",
+     "imageCredit": "Wikimedia Commons, via “Padma Bank”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_84e0ab1c1eac.jpg"
+    },
+    {
+     "kind": "reaction",
+     "text": "this has never happened in bangladesh's banking history.",
+     "emoji": "😳",
+     "imageCredit": "Wikimedia Commons, via “Bangladesh Bank”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_73066d5a811a.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "banks lend out money people save. if loans don't come back, the bank runs dry.",
+     "imageCredit": "Wikimedia Commons, via “Liquidation”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_2de11684028f.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "now it gets closed down, and what's left gets shared out.",
+     "imageCredit": "Wikimedia Commons, via “Bangladesh Bank”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_a796b90796ae.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-30-40f80c37",
+   "headline": "EU's New Forest Rule Kicks In",
+   "category": "Health and environment",
+   "date": "2026-12-30",
+   "developing": false,
+   "sources": [
+    {
+     "outlet": "AFP",
+     "url": "https://www.afp.com/en/new-eu-deforestation-law-sparks-concern-among-small-farmers"
+    },
+    {
+     "outlet": "Mongabay",
+     "url": "https://news.mongabay.com/short-article/2026/12/eu-antideforestation-law-goes-into-effect-finally/"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: European Union",
+     "url": "https://en.wikipedia.org/wiki/European_Union"
+    },
+    {
+     "outlet": "Wikipedia: EU Regulation on Deforestation-free products",
+     "url": "https://en.wikipedia.org/wiki/EU_Regulation_on_Deforestation-free_products"
+    },
+    {
+     "outlet": "Wikipedia: Small and medium enterprises",
+     "url": "https://en.wikipedia.org/wiki/Small_and_medium_enterprises"
+    },
+    {
+     "outlet": "Wikipedia: Economy of the European Union",
+     "url": "https://en.wikipedia.org/wiki/Economy_of_the_European_Union"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "europe wants receipts for its forests 🌳",
+     "imageCredit": "Wikimedia Commons, via “EU Regulation on Deforestation-free products”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_00d2c6bb5829.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "the EU, a big team of 27 countries, made a new forest rule.",
+     "imageCredit": "Wikimedia Commons, via “European Union”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_9a4d9d31e995.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "big and medium companies can't sell certain stuff grown where forests got chopped.",
+     "imageCredit": "Wikimedia Commons, via “Economy of the European Union”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_882992aa5629.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "the forest cut-off year",
+     "stat": "2020",
+     "imageCredit": "Wikimedia Commons, via “European Union”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_ad34baf54d1f.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "a palm oil farm in malaysia. forests can turn into farms.",
+     "imageCredit": "Wikimedia Commons, via “EU Regulation on Deforestation-free products”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_00d2c6bb5829.jpg"
+    },
+    {
+     "kind": "reaction",
+     "text": "land cleared after december 31, 2020? not allowed.",
+     "emoji": "🪓",
+     "imageCredit": "Wikimedia Commons, via “European Union”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_475f48469b30.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "the goal: stuff people in europe buy shouldn't make the world lose its forests.",
+     "imageCredit": "Wikimedia Commons, via “European Union”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_44fe92c987a3.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "that's a rule for almost 452 million shoppers 🛒",
+     "imageCredit": "Wikimedia Commons, via “Economy of the European Union”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_882992aa5629.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-30-db5914b5",
+   "headline": "North Korea's $7 Billion Crypto Haul",
+   "category": "Law and crime",
+   "date": "2026-12-30",
+   "developing": true,
+   "sources": [
+    {
+     "outlet": "AFP",
+     "url": "https://www.afp.com/en/north-korea-stole-record-7-billion-cryptocurrency-2026-seoul"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: South Korea",
+     "url": "https://en.wikipedia.org/wiki/South_Korea"
+    },
+    {
+     "outlet": "Wikipedia: National Intelligence Service (South Korea)",
+     "url": "https://en.wikipedia.org/wiki/National_Intelligence_Service_(South_Korea)"
+    },
+    {
+     "outlet": "Wikipedia: North Korea",
+     "url": "https://en.wikipedia.org/wiki/North_Korea"
+    },
+    {
+     "outlet": "Wikipedia: United States dollar",
+     "url": "https://en.wikipedia.org/wiki/United_States_dollar"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "north korea's hackers had a huge year 💻",
+     "imageCredit": "Wikimedia Commons, via “North Korea”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_570317d35396.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "south korea's spies say north korea took $7 billion in internet money.",
+     "imageCredit": "Wikimedia Commons, via “National Intelligence Service (South Korea)”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_55d32329c3dd.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "how? sneaky break-ins, but through computers, at companies in other countries.",
+     "imageCredit": "Wikimedia Commons, via “North Korea”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_d2641eb359cf.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "allegedly from one company: binance",
+     "stat": "$6B",
+     "imageCredit": "Wikimedia Commons, via “United States dollar”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_474a50f727f4.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "the twist: the world has rules blocking north korea from trading. this dodges them.",
+     "imageCredit": "Wikimedia Commons, via “North Korea”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_33198969e43a.jpg"
+    },
+    {
+     "kind": "reaction",
+     "text": "nobody has seen them grab this much before.",
+     "emoji": "🤯",
+     "imageCredit": "Wikimedia Commons, via “South Korea”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_1f47d52210de.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "if hackers can take billions from big companies, keeping your own money safe online really matters.",
+     "imageCredit": "Wikimedia Commons, via “United States dollar”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_474a50f727f4.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "$7 billion in one year. a record nobody wanted.",
+     "imageCredit": "Wikimedia Commons, via “North Korea”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_570317d35396.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-30-c6607a7f",
+   "headline": "Greece Blocks Ministers From Spyware Trial",
+   "category": "Law and crime",
+   "date": "2026-12-30",
+   "developing": true,
+   "sources": [
+    {
+     "outlet": "AFP via RFI",
+     "url": "https://www.rfi.fr/en/middle-east/20261230-greece-bans-ministers-from-testifying-in-israeli-made-spyware-trial"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Greece",
+     "url": "https://en.wikipedia.org/wiki/Greece"
+    },
+    {
+     "outlet": "Wikipedia: Government of Greece",
+     "url": "https://en.wikipedia.org/wiki/Government_of_Greece"
+    },
+    {
+     "outlet": "Wikipedia: Cabinet of Greece",
+     "url": "https://en.wikipedia.org/wiki/Cabinet_of_Greece"
+    },
+    {
+     "outlet": "Wikipedia: Judiciary of Greece",
+     "url": "https://en.wikipedia.org/wiki/Judiciary_of_Greece"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "greek ministers: banned from spilling the tea ☕",
+     "imageCredit": "Wikimedia Commons, via “Greece”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_8fd5c644b253.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "a greek court is looking again at a case about secret spy software.",
+     "imageCredit": "Wikimedia Commons, via “Greece”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_50bdbaa9ffda.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "people say an app called predator watched dozens of people.",
+     "imageCredit": "Wikimedia Commons, via “Greece”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_1b28421b65c1.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "the twist: top government helpers aren't allowed to tell the judge what they know.",
+     "imageCredit": "Wikimedia Commons, via “Cabinet of Greece”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_19de049f7186.jpg"
+    },
+    {
+     "kind": "reaction",
+     "text": "the reason given? keeping the country safe.",
+     "emoji": "🤐",
+     "imageCredit": "Wikimedia Commons, via “Cabinet of Greece”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_a56dc62204c4.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "the government says it never used the spy software at all.",
+     "imageCredit": "Wikimedia Commons, via “Cabinet of Greece”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_19de049f7186.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "when leaders keep secrets from a court, it's harder to know if people's privacy is safe.",
+     "imageCredit": "Wikimedia Commons, via “Greece”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_28cfe11e8213.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "so who's telling the truth? the trial isn't over yet.",
+     "imageCredit": "Wikimedia Commons, via “Greece”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_8fd5c644b253.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-30-7ee6db44",
+   "headline": "Panama's Ex-President Sentenced From Afar",
+   "category": "Law and crime",
+   "date": "2026-12-30",
+   "developing": false,
+   "sources": [
+    {
+     "outlet": "AFP",
+     "url": "https://www.afp.com/en/ex-panama-president-hit-10-year-jail-term-money-laundering"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Panama",
+     "url": "https://en.wikipedia.org/wiki/Panama"
+    },
+    {
+     "outlet": "Wikipedia: List of heads of state of Panama",
+     "url": "https://en.wikipedia.org/wiki/List_of_heads_of_state_of_Panama"
+    },
+    {
+     "outlet": "Wikipedia: Ricardo Martinelli",
+     "url": "https://en.wikipedia.org/wiki/Ricardo_Martinelli"
+    },
+    {
+     "outlet": "Wikipedia: Trial in absentia",
+     "url": "https://en.wikipedia.org/wiki/Trial_in_absentia"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "a jail sentence… for an empty chair 👀",
+     "imageCredit": "Wikimedia Commons, via “Ricardo Martinelli”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_242fd92191ec.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "a panama court punished its former boss of the country, ricardo martinelli.",
+     "imageCredit": "Wikimedia Commons, via “Panama”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_d8edb55cb90c.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "martinelli was panama's president from 2009 to 2014.",
+     "imageCredit": "Wikimedia Commons, via “Ricardo Martinelli”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_242fd92191ec.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "the crime: money laundering, making bad money look clean, linked to builder odebrecht.",
+     "imageCredit": "Wikimedia Commons, via “List of heads of state of Panama”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_fd9ef32503fa.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "fine on top of jail",
+     "stat": "$11M",
+     "imageCredit": "Wikimedia Commons, via “Panama”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_90b70a71dd0e.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "here's the thing: he wasn't there. colombia is protecting him and lets him stay.",
+     "imageCredit": "Wikimedia Commons, via “List of heads of state of Panama”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_d64b6df8d9e6.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "even the biggest boss of a country is supposed to follow the same rules as you.",
+     "imageCredit": "Wikimedia Commons, via “Panama”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_638968cc5987.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "10 years in prison, but for now, he's in colombia.",
+     "imageCredit": "Wikimedia Commons, via “Panama”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_425e2b4a1632.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-29-b0ab0bec",
+   "headline": "Cyprus Crowd Protests US Strikes on Cuba",
+   "category": "Politics and elections",
+   "date": "2026-12-29",
+   "developing": false,
+   "sources": [
+    {
+     "outlet": "Cyprus Mail",
+     "url": "https://cyprus-mail.com/2026/12/29/protest-outside-us-embassy-against-strikes-on-cuba"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Nicosia",
+     "url": "https://en.wikipedia.org/wiki/Nicosia"
+    },
+    {
+     "outlet": "Wikipedia: Cyprus",
+     "url": "https://en.wikipedia.org/wiki/Cyprus"
+    },
+    {
+     "outlet": "Wikipedia: United States Armed Forces",
+     "url": "https://en.wikipedia.org/wiki/United_States_Armed_Forces"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "cyprus has some words for america 📢",
+     "imageCredit": "Wikimedia Commons, via “Nicosia”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_2a9b32128646.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "hundreds gathered outside america's embassy, its office in another country, in nicosia.",
+     "imageCredit": "Wikimedia Commons, via “Nicosia”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_1bfb486eebe6.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "they're upset because america's military launched strikes on cuba.",
+     "imageCredit": "Wikimedia Commons, via “Cyprus”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_f6a1a0ec490b.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "nicosia is the capital of cyprus, an island in the mediterranean.",
+     "imageCredit": "Wikimedia Commons, via “Nicosia”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_677263d49c2f.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "they say it breaks the UN charter, the big rulebook countries share.",
+     "imageCredit": "Wikimedia Commons, via “Nicosia”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_b6462a533f58.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "like a playground, the world's rules only work if every country plays by them.",
+     "imageCredit": "Wikimedia Commons, via “Nicosia”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_57643b92ae83.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "hundreds of people, one message: cuba gets to be its own boss.",
+     "imageCredit": "Wikimedia Commons, via “Nicosia”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_2a9b32128646.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-29-af374c95",
+   "headline": "Brazilian Goalkeeper Dies in Boat Accident",
+   "category": "Disasters and accidents",
+   "date": "2026-12-29",
+   "developing": false,
+   "sources": [
+    {
+     "outlet": "AFP",
+     "url": "https://www.afp.com/en/santos-goalkeeper-diogenes-and-baby-son-among-four-killed-speedboat-accident"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Football in Brazil",
+     "url": "https://en.wikipedia.org/wiki/Football_in_Brazil"
+    },
+    {
+     "outlet": "Wikipedia: Diógenes (footballer, born 2001)",
+     "url": "https://en.wikipedia.org/wiki/Di%C3%B3genes_(footballer%2C_born_2001)"
+    },
+    {
+     "outlet": "Wikipedia: Armação dos Búzios",
+     "url": "https://en.wikipedia.org/wiki/Arma%C3%A7%C3%A3o_dos_B%C3%BAzios"
+    },
+    {
+     "outlet": "Wikipedia: Rio de Janeiro (state)",
+     "url": "https://en.wikipedia.org/wiki/Rio_de_Janeiro_(state)"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "a sad day at sea in brazil",
+     "imageCredit": "Wikimedia Commons, via “Armação dos Búzios”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_e28e6e798afe.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "a goalkeeper named diógenes died in a speedboat accident in brazil.",
+     "imageCredit": "Wikimedia Commons, via “Diógenes (footballer, born 2001)”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_618521865ee2.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "his 11-month-old son, his mom, and the baby's nanny died too.",
+     "imageCredit": "Wikimedia Commons, via “Diógenes (footballer, born 2001)”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_38acaf8abed0.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "it happened off búzios, a place people visit from around the world.",
+     "imageCredit": "Wikimedia Commons, via “Armação dos Búzios”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_e28e6e798afe.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "people rescuers brought back safe",
+     "stat": "25",
+     "imageCredit": "Wikimedia Commons, via “Rio de Janeiro (state)”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_9f9986991b8d.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "football is loved in brazil, where most people are fans. losing a player hurts many.",
+     "imageCredit": "Wikimedia Commons, via “Football in Brazil”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_416393c1c98c.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "we're thinking of his family and everyone who loved them 🕯️",
+     "imageCredit": "Wikimedia Commons, via “Diógenes (footballer, born 2001)”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_70ca243fc493.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-29-4f988c68",
+   "headline": "Philippine government freezes AirAsia layoffs and pilot strike",
+   "category": "Business and economy",
+   "date": "2026-12-29",
+   "developing": true,
+   "sources": [
+    {
+     "outlet": "ABS-CBN News",
+     "url": "https://www.abs-cbn.com/news/business/2026/12/29/dole-stops-impending-termination-of-airasia-pilots-fas-1605"
+    },
+    {
+     "outlet": "Philippine Daily Inquirer",
+     "url": "https://newsinfo.inquirer.net/2365138/dole-steps-in-to-halt-airasia-layoffs-avert-dec-31-strike/"
+    },
+    {
+     "outlet": "The Philippine Star",
+     "url": "https://www.philstar.com/business/2026/12/29/2579839/dole-halts-airasia-philippines-job-cuts-bars-pilots-strike"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Philippines",
+     "url": "https://en.wikipedia.org/wiki/Philippines"
+    },
+    {
+     "outlet": "Wikipedia: Department of Labor and Employment (Philippines)",
+     "url": "https://en.wikipedia.org/wiki/Department_of_Labor_and_Employment_(Philippines)"
+    },
+    {
+     "outlet": "Wikipedia: Philippines AirAsia",
+     "url": "https://en.wikipedia.org/wiki/Philippines_AirAsia"
+    },
+    {
+     "outlet": "Wikipedia: Layoff",
+     "url": "https://en.wikipedia.org/wiki/Layoff"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "airline drama just hit pause ⏸️",
+     "imageCredit": "Wikimedia Commons, via “Philippines AirAsia”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_68d301f68183.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "a cheap-ticket airline in the philippines planned to let 235 workers go.",
+     "imageCredit": "Wikimedia Commons, via “Philippines AirAsia”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_91e7a29346b2.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "its pilots planned a strike: stopping work on purpose, december 31.",
+     "imageCredit": "Wikimedia Commons, via “Philippines AirAsia”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_49982bbc4725.jpg"
+    },
+    {
+     "kind": "reaction",
+     "text": "then the government's job referee blew the whistle.",
+     "emoji": "😮",
+     "imageCredit": "Wikimedia Commons, via “Department of Labor and Employment (Philippines)”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_268f8c5c575d.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "jobs put on hold",
+     "stat": "235",
+     "imageCredit": "Wikimedia Commons, via “Philippines AirAsia”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_463cc0590f03.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "like a teacher stopping a playground fight: no firing, no strike.",
+     "imageCredit": "Wikimedia Commons, via “Philippines”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_176489eff9ae.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "when bosses and workers fight, your trip can get stuck. this pause stops the fight, for now.",
+     "imageCredit": "Wikimedia Commons, via “Philippines”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_9c67e7054814.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "next up: the government sorts out who's right. ✈️",
+     "imageCredit": "Wikimedia Commons, via “Philippines”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_842e217d23b1.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-29-4bca8f2b",
+   "headline": "Brain doctor becomes Northern Cyprus prime minister",
+   "category": "Politics and elections",
+   "date": "2026-12-29",
+   "developing": false,
+   "sources": [
+    {
+     "outlet": "AFP via RFI",
+     "url": "https://www.rfi.fr/en/international-news/20261229-north-cyprus-new-pro-reunification-govt-takes-office"
+    },
+    {
+     "outlet": "Al Jazerra",
+     "url": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Sıla Usar İncirli",
+     "url": "https://en.wikipedia.org/wiki/S%C4%B1la_Usar_%C4%B0ncirli"
+    },
+    {
+     "outlet": "Wikipedia: Prime Minister of Northern Cyprus",
+     "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Northern_Cyprus"
+    },
+    {
+     "outlet": "Wikipedia: Northern Cyprus",
+     "url": "https://en.wikipedia.org/wiki/Northern_Cyprus"
+    },
+    {
+     "outlet": "Wikipedia: Coalition government",
+     "url": "https://en.wikipedia.org/wiki/Coalition_government"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "a brain doctor just became prime minister 🧠",
+     "imageCredit": "Wikimedia Commons, via “Sıla Usar İncirli”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_c93c09b3eda6.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "sıla usar i̇ncirli is now prime minister: the boss of northern cyprus' government.",
+     "imageCredit": "Wikimedia Commons, via “Sıla Usar İncirli”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_20099f365e97.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "northern cyprus is the top third of one island in the sea.",
+     "imageCredit": "Wikimedia Commons, via “Northern Cyprus”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_a407520d3333.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "only one country, turkey, says it's a real country.",
+     "imageCredit": "Wikimedia Commons, via “Northern Cyprus”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_6c5100a5c0f1.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "her team is two parties sharing power, like friends splitting a cake.",
+     "imageCredit": "Wikimedia Commons, via “Northern Cyprus”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_adef7ec5891b.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "her team wants the split island to be one again. no government there wanted that since 2019.",
+     "imageCredit": "Wikimedia Commons, via “Northern Cyprus”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_ed1d5990f17c.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "can the two halves become one island again? stay tuned 🧩",
+     "imageCredit": "Wikimedia Commons, via “Northern Cyprus”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_6bd16fc7e67a.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-29-e7f9fb39",
+   "headline": "South Korea's foreign adoptions stop after seven decades",
+   "category": "Politics and elections",
+   "date": "2026-12-29",
+   "developing": false,
+   "sources": [
+    {
+     "outlet": "AP",
+     "url": "https://apnews.com/article/south-korea-zero-foreign-adoptions-2026-6ea4ff36fab4b5eb8ced24c257332156"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Ministry of Health and Welfare (South Korea)",
+     "url": "https://en.wikipedia.org/wiki/Ministry_of_Health_and_Welfare_(South_Korea)"
+    },
+    {
+     "outlet": "Wikipedia: International adoption",
+     "url": "https://en.wikipedia.org/wiki/International_adoption"
+    },
+    {
+     "outlet": "Wikipedia: Government of South Korea",
+     "url": "https://en.wikipedia.org/wiki/Government_of_South_Korea"
+    },
+    {
+     "outlet": "Wikipedia: Adoption in South Korea",
+     "url": "https://en.wikipedia.org/wiki/Adoption_in_South_Korea"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "zero. first time in seven decades.",
+     "imageCredit": "Wikimedia Commons, via “Government of South Korea”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_9c00b8288093.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "adoption means a kid joins a new family for good.",
+     "imageCredit": "Wikimedia Commons, via “International adoption”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_45c8a3665df1.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "starting after the korean war ended in 1953, many korean kids went to families abroad.",
+     "imageCredit": "Wikimedia Commons, via “Government of South Korea”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_1d6f0472e9b6.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "expected adoptions abroad in 2026",
+     "stat": "0",
+     "imageCredit": "Wikimedia Commons, via “Ministry of Health and Welfare (South Korea)”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_7410519f1508.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "in july 2025, the government took the job from private agencies.",
+     "imageCredit": "Wikimedia Commons, via “Ministry of Health and Welfare (South Korea)”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_393532f8e9b3.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "it also joined the hague convention, a world rulebook for adoptions.",
+     "imageCredit": "Wikimedia Commons, via “Government of South Korea”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_d564e754764f.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "south korea has long wanted more kids adopted by families at home. this is a huge step.",
+     "imageCredit": "Wikimedia Commons, via “Government of South Korea”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_016effc181da.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "seven decades of sending kids abroad, and now: zero.",
+     "imageCredit": "Wikimedia Commons, via “Government of South Korea”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_a422bbde6ee1.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-29-13e542f5",
+   "headline": "Mongolia enthrones its new top Buddhist leader",
+   "category": "Politics and elections",
+   "date": "2026-12-29",
+   "developing": false,
+   "sources": [
+    {
+     "outlet": "AFP",
+     "url": "https://www.afp.com/en/mongolia-enthrones-boy-buddhist-leader-risking-china-ire"
+    },
+    {
+     "outlet": "AP",
+     "url": "https://apnews.com/article/mongolia-buddhist-tibetan-spiritual-leader-bogd-4fc12cee3e64941ac0de39ee17a47a57"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: 10th Jebtsundamba Khutuktu",
+     "url": "https://en.wikipedia.org/wiki/10th_Jebtsundamba_Khutuktu"
+    },
+    {
+     "outlet": "Wikipedia: Jebtsundamba Khutuktu",
+     "url": "https://en.wikipedia.org/wiki/Jebtsundamba_Khutuktu"
+    },
+    {
+     "outlet": "Wikipedia: Gandantegchinlen Monastery",
+     "url": "https://en.wikipedia.org/wiki/Gandantegchinlen_Monastery"
+    },
+    {
+     "outlet": "Wikipedia: Ulaanbaatar",
+     "url": "https://en.wikipedia.org/wiki/Ulaanbaatar"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "a kid just became mongolia's top lama",
+     "imageCredit": "Wikimedia Commons, via “Jebtsundamba Khutuktu”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_d1c6014918bb.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "mongolia's buddhists put their new spiritual leader, born around 2015, on the throne.",
+     "imageCredit": "Wikimedia Commons, via “Gandantegchinlen Monastery”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_4672e13e8906.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "buddhists believe he's the same leader, reborn for the 10th time.",
+     "imageCredit": "Wikimedia Commons, via “Jebtsundamba Khutuktu”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_f5eb05bce4a0.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "the ceremony was at gandan monastery, home to 100+ monks.",
+     "imageCredit": "Wikimedia Commons, via “Gandantegchinlen Monastery”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_cee556474e39.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "metre-tall golden statue inside",
+     "stat": "26",
+     "imageCredit": "Wikimedia Commons, via “Gandantegchinlen Monastery”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_c31745c231ee.jpg"
+    },
+    {
+     "kind": "reaction",
+     "text": "china spoke up: keep the dalai lama's influence out.",
+     "emoji": "😬",
+     "imageCredit": "Wikimedia Commons, via “Jebtsundamba Khutuktu”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_6056c557b774.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "it's like a big kid telling you who your friends can be. countries care about that.",
+     "imageCredit": "Wikimedia Commons, via “Gandantegchinlen Monastery”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_b1fc1dc5d125.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "fun fact: ulaanbaatar is the world's coldest capital city 🥶",
+     "imageCredit": "Wikimedia Commons, via “Ulaanbaatar”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_ea04cf565e7a.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-29-6be6f767",
+   "headline": "Iraq's youngest PM reins in Iran-backed militia",
+   "category": "Politics and elections",
+   "date": "2026-12-29",
+   "developing": true,
+   "sources": [
+    {
+     "outlet": "The National",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/29/iraq-pm-orders-pmfs-baghdad-belt-command-and-12th-brigade-to-split-from-iran-backed-nujaba-militia/"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Iraq",
+     "url": "https://en.wikipedia.org/wiki/Iraq"
+    },
+    {
+     "outlet": "Wikipedia: Prime Minister of Iraq",
+     "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Iraq"
+    },
+    {
+     "outlet": "Wikipedia: Ali al-Zaidi",
+     "url": "https://en.wikipedia.org/wiki/Ali_al-Zaidi"
+    },
+    {
+     "outlet": "Wikipedia: Harakat Hezbollah al-Nujaba",
+     "url": "https://en.wikipedia.org/wiki/Harakat_Hezbollah_al-Nujaba"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "iraq's youngest-ever boss makes a big move",
+     "imageCredit": "Wikimedia Commons, via “Ali al-Zaidi”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_d022c3d7c3e5.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "iraq's prime minister, the boss of the government, gave a big order.",
+     "imageCredit": "Wikimedia Commons, via “Prime Minister of Iraq”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_816859649bbc.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "a militia is an armed group that isn't the regular army.",
+     "imageCredit": "Wikimedia Commons, via “Iraq”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_82665b113607.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "this militia gets money, weapons and training from iran.",
+     "imageCredit": "Wikimedia Commons, via “Iraq”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_a305bd989f81.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "now its fighters must take orders from the popular mobilization forces.",
+     "imageCredit": "Wikimedia Commons, via “Iraq”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_9ccadfc6b419.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "his age when he became pm",
+     "stat": "41",
+     "imageCredit": "Wikimedia Commons, via “Ali al-Zaidi”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_8848de3ec8a0.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "iraq is pushing back on groups backed by iran, its next-door neighbor. that changes who's in charge.",
+     "imageCredit": "Wikimedia Commons, via “Iraq”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_b5384c36fc22.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "he used to be a banker. now he's playing chess ♟️",
+     "imageCredit": "Wikimedia Commons, via “Prime Minister of Iraq”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_7f03f1dffe7a.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-29-7e59a6f2",
+   "headline": "Kyrgyzstan moves to ban surrogacy for foreigners",
+   "category": "Law and crime",
+   "date": "2026-12-29",
+   "developing": false,
+   "sources": [
+    {
+     "outlet": "AFP via France 24",
+     "url": "https://www.france24.com/en/live-news/20261229-kyrgyzstan-moves-to-tighten-laws-as-surrogacy-scandal-grips-country"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Kyrgyzstan",
+     "url": "https://en.wikipedia.org/wiki/Kyrgyzstan"
+    },
+    {
+     "outlet": "Wikipedia: Supreme Council (Kyrgyzstan)",
+     "url": "https://en.wikipedia.org/wiki/Supreme_Council_(Kyrgyzstan)"
+    },
+    {
+     "outlet": "Wikipedia: Surrogacy",
+     "url": "https://en.wikipedia.org/wiki/Surrogacy"
+    },
+    {
+     "outlet": "Wikipedia: Bishkek",
+     "url": "https://en.wikipedia.org/wiki/Bishkek"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "22 babies found in one house",
+     "imageCredit": "Wikimedia Commons, via “Bishkek”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_3514196644bc.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "in kyrgyzstan's capital, bishkek, 22 babies were found in one home.",
+     "imageCredit": "Wikimedia Commons, via “Kyrgyzstan”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_9988379e3a45.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "surrogacy: one woman carries a baby for another family.",
+     "imageCredit": "Wikimedia Commons, via “Surrogacy”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_9898cc254b01.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "now lawmakers want to ban surrogacy for people from other countries.",
+     "imageCredit": "Wikimedia Commons, via “Supreme Council (Kyrgyzstan)”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_8ff2b06e202a.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "years in prison for breaking it",
+     "stat": "8–20",
+     "imageCredit": "Wikimedia Commons, via “Kyrgyzstan”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_177b8dcdcfa4.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "it's a big question: who can ask someone else to carry their baby, and from where?",
+     "imageCredit": "Wikimedia Commons, via “Surrogacy”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_b1c7426f31db.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "a small group of lawmakers said yes. it's not law yet.",
+     "imageCredit": "Wikimedia Commons, via “Kyrgyzstan”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_92f5b7b08add.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-29-56cda074",
+   "headline": "Drought puts all of Tamil Nadu in emergency",
+   "category": "Disasters and accidents",
+   "date": "2026-12-29",
+   "developing": true,
+   "sources": [
+    {
+     "outlet": "India Today",
+     "url": "https://www.indiatoday.in/india/tamil-nadu/story/tamil-nadu-drought-all-38-districts-rs-6000-crore-relief-ptag-3070606-2026-12-29"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Government of Tamil Nadu",
+     "url": "https://en.wikipedia.org/wiki/Government_of_Tamil_Nadu"
+    },
+    {
+     "outlet": "Wikipedia: Tamil Nadu",
+     "url": "https://en.wikipedia.org/wiki/Tamil_Nadu"
+    },
+    {
+     "outlet": "Wikipedia: State of emergency",
+     "url": "https://en.wikipedia.org/wiki/State_of_emergency"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "a whole state is very, very thirsty",
+     "imageCredit": "Wikimedia Commons, via “Tamil Nadu”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_5186ee255859.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "tamil nadu, at the very bottom of india, is in a big drought.",
+     "imageCredit": "Wikimedia Commons, via “Tamil Nadu”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_d65c06189437.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "a drought means way too little water for a long time.",
+     "imageCredit": "Wikimedia Commons, via “Tamil Nadu”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_adac1eb80dd1.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "all 38 districts are in a state of emergency. every single one.",
+     "imageCredit": "Wikimedia Commons, via “Tamil Nadu”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_5d62aeff234f.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "an emergency lets the government do extra things to keep people safe.",
+     "imageCredit": "Wikimedia Commons, via “State of emergency”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_b27072920fa3.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "that's US$640.7 million for help",
+     "stat": "Rs 6,000 crore",
+     "imageCredit": "Wikimedia Commons, via “Tamil Nadu”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_e5066540158d.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "water is for drinking, cooking and growing food. when it runs short, everyone needs help.",
+     "imageCredit": "Wikimedia Commons, via “Government of Tamil Nadu”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_1f1f705e0f94.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "the money is meant to help people get through it 🙏",
+     "imageCredit": "Wikimedia Commons, via “Government of Tamil Nadu”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_d0ebdc882c32.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-29-acd807cc",
+   "headline": "Record 75-hour snowfall brings deadly avalanches in Kashmir",
+   "category": "Disasters and accidents",
+   "date": "2026-12-29",
+   "developing": true,
+   "sources": [
+    {
+     "outlet": "India Today",
+     "url": "https://www.indiatoday.in/india/jammu-and-kashmir/story/kashmir-snowfall-16-dead-avalanches-rockslide-sonamarg-evacuations-3070566-2026-12-29"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Winter storm",
+     "url": "https://en.wikipedia.org/wiki/Winter_storm"
+    },
+    {
+     "outlet": "Wikipedia: Avalanche",
+     "url": "https://en.wikipedia.org/wiki/Avalanche"
+    },
+    {
+     "outlet": "Wikipedia: Rockslide",
+     "url": "https://en.wikipedia.org/wiki/Rockslide"
+    },
+    {
+     "outlet": "Wikipedia: Jammu and Kashmir (union territory)",
+     "url": "https://en.wikipedia.org/wiki/Jammu_and_Kashmir_(union_territory)"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "it snowed for 75 hours straight",
+     "imageCredit": "Wikimedia Commons, via “Avalanche”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_822e75ff6380.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "in jammu and kashmir, india, snow fell without stopping. a new record.",
+     "imageCredit": "Wikimedia Commons, via “Jammu and Kashmir (union territory)”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_59492a46eeac.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "hours of snow, more than 3 days",
+     "stat": "75",
+     "imageCredit": "Wikimedia Commons, via “Winter storm”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_cda8fef65690.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "so much snow caused avalanches: snow rushing down mountains, very fast.",
+     "imageCredit": "Wikimedia Commons, via “Avalanche”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_50a3915d20a5.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "there was a rockslide too: big rocks tumbling down a hill.",
+     "imageCredit": "Wikimedia Commons, via “Rockslide”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_fb2ff1c6d9b3.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "at least 23 people died. people are still finding out more.",
+     "imageCredit": "Wikimedia Commons, via “Avalanche”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_f59bff83102b.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "snow can be fun to play in. but too much, on steep mountains, can be dangerous.",
+     "imageCredit": "Wikimedia Commons, via “Winter storm”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_8ff517f4f27e.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "sending care to the families in kashmir 🕯️",
+     "imageCredit": "Wikimedia Commons, via “Winter storm”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_b8c5faab7da7.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-27-950601cc",
+   "headline": "Maldives resorts can party for the holidays again",
+   "category": "Law and crime",
+   "date": "2026-12-27",
+   "developing": false,
+   "sources": [
+    {
+     "outlet": "AFP via Malay Mail",
+     "url": "https://www.malaymail.com/news/world/2026/12/27/maldives-lifts-christmas-new-year-restrictions-after-us-warning-over-tourism/248651"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Maldives",
+     "url": "https://en.wikipedia.org/wiki/Maldives"
+    },
+    {
+     "outlet": "Wikipedia: Politics of the Maldives",
+     "url": "https://en.wikipedia.org/wiki/Politics_of_the_Maldives"
+    },
+    {
+     "outlet": "Wikipedia: Christmas",
+     "url": "https://en.wikipedia.org/wiki/Christmas"
+    },
+    {
+     "outlet": "Wikipedia: New Year",
+     "url": "https://en.wikipedia.org/wiki/New_Year"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "beach holiday parties are back on 🎄",
+     "imageCredit": "Wikimedia Commons, via “Maldives”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_61191d4270e0.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "the maldives put limits on christmas and new year parties at resorts.",
+     "imageCredit": "Wikimedia Commons, via “Christmas”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_18236b12795f.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "the maldives is a chain of 26 atolls in the indian ocean.",
+     "imageCredit": "Wikimedia Commons, via “Maldives”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_6c62a147caa4.jpg"
+    },
+    {
+     "kind": "reaction",
+     "text": "then the usa spoke up and said it didn't like that.",
+     "emoji": "🙃",
+     "imageCredit": "Wikimedia Commons, via “Christmas”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_47f03113b504.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "so the maldives changed its mind and took the limits away.",
+     "imageCredit": "Wikimedia Commons, via “Christmas”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_5c04fa0cf763.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "if you dream of a sunny island holiday in december, the party rules just got easier.",
+     "imageCredit": "Wikimedia Commons, via “Maldives”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_61191d4270e0.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "countdown at the resort? back on. 🎉",
+     "imageCredit": "Wikimedia Commons, via “New Year”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_889e2058b952.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-29-2cdf1700",
+   "headline": "Philippines hits pause on AirAsia job fight",
+   "category": "Business and economy",
+   "date": "2026-12-29",
+   "developing": true,
+   "sources": [
+    {
+     "outlet": "Philippine Daily Inquirer",
+     "url": "https://newsinfo.inquirer.net/2365138/dole-steps-in-to-halt-airasia-layoffs-avert-dec-31-strike/"
+    },
+    {
+     "outlet": "The Philippine Star",
+     "url": "https://www.philstar.com/business/2026/12/29/2579839/dole-halts-airasia-philippines-job-cuts-bars-pilots-strike"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Philippines",
+     "url": "https://en.wikipedia.org/wiki/Philippines"
+    },
+    {
+     "outlet": "Wikipedia: Department of Labor and Employment (Philippines)",
+     "url": "https://en.wikipedia.org/wiki/Department_of_Labor_and_Employment_(Philippines)"
+    },
+    {
+     "outlet": "Wikipedia: Philippines AirAsia",
+     "url": "https://en.wikipedia.org/wiki/Philippines_AirAsia"
+    },
+    {
+     "outlet": "Wikipedia: Layoff",
+     "url": "https://en.wikipedia.org/wiki/Layoff"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "airline drama just got a time-out",
+     "imageCredit": "Wikimedia Commons, via “Philippines AirAsia”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_68d301f68183.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "workers airasia planned to let go",
+     "stat": "235",
+     "imageCredit": "Wikimedia Commons, via “Philippines AirAsia”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_91e7a29346b2.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "the pilots planned a strike, which means stopping work, on december 31.",
+     "imageCredit": "Wikimedia Commons, via “Philippines AirAsia”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_49982bbc4725.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "then the labor department, the work-rules referee, stepped in.",
+     "imageCredit": "Wikimedia Commons, via “Department of Labor and Employment (Philippines)”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_268f8c5c575d.jpg"
+    },
+    {
+     "kind": "reaction",
+     "text": "both plans: paused. no firing, no strike.",
+     "emoji": "🛑",
+     "imageCredit": "Wikimedia Commons, via “Philippines AirAsia”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_463cc0590f03.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "the philippines has about 7,641 islands. no strike helps keep cheap flights between them going.",
+     "imageCredit": "Wikimedia Commons, via “Philippines”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_176489eff9ae.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "next up: the referee decides who's right. ✈️",
+     "imageCredit": "Wikimedia Commons, via “Philippines”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_9c67e7054814.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-28-40fbbe68",
+   "headline": "Thailand's top court benches 25 senators",
+   "category": "Law and crime",
+   "date": "2026-12-28",
+   "developing": true,
+   "sources": [
+    {
+     "outlet": "AFP via The Philippine Star",
+     "url": "https://philstarlife.com/news-and-views/325472-thai-court-suspends-25-senators-accused-vote-rigging"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Supreme Court of Thailand",
+     "url": "https://en.wikipedia.org/wiki/Supreme_Court_of_Thailand"
+    },
+    {
+     "outlet": "Wikipedia: Thailand",
+     "url": "https://en.wikipedia.org/wiki/Thailand"
+    },
+    {
+     "outlet": "Wikipedia: Senate of Thailand",
+     "url": "https://en.wikipedia.org/wiki/Senate_of_Thailand"
+    },
+    {
+     "outlet": "Wikipedia: Election Commission of Thailand",
+     "url": "https://en.wikipedia.org/wiki/Election_Commission_of_Thailand"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "25 senators just got benched",
+     "imageCredit": "Wikimedia Commons, via “Senate of Thailand”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_f10ece1f0e04.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "thailand's top court told 25 senators: stop working for now.",
+     "imageCredit": "Wikimedia Commons, via “Supreme Court of Thailand”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_f7acc4da5171.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "senators are grown-ups who help make the country's rules.",
+     "imageCredit": "Wikimedia Commons, via “Senate of Thailand”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_9762455d54d8.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "the vote referees say 77 people messed with the 2024 senate vote.",
+     "imageCredit": "Wikimedia Commons, via “Election Commission of Thailand”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_5df3d2371ab2.jpg"
+    },
+    {
+     "kind": "reaction",
+     "text": "like kids accused of rigging a class vote.",
+     "emoji": "😬",
+     "imageCredit": "Wikimedia Commons, via “Thailand”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_bda6b36ee6c2.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "seats in thailand's senate",
+     "stat": "200",
+     "imageCredit": "Wikimedia Commons, via “Thailand”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_e5e3911227a9.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "fair votes mean the people in charge are really the ones everyone picked.",
+     "imageCredit": "Wikimedia Commons, via “Thailand”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_e21c95776a89.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "now everyone waits. and this court's answer is final. ⚖️",
+     "imageCredit": "Wikimedia Commons, via “Supreme Court of Thailand”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_796378667b42.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-27-f50cdc37",
+   "headline": "A chemistry professor runs for Serbia's president",
+   "category": "Politics and elections",
+   "date": "2026-12-27",
+   "developing": true,
+   "sources": [
+    {
+     "outlet": "AFP via France 24",
+     "url": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign"
+    },
+    {
+     "outlet": "Reuters",
+     "url": "https://www.reuters.com/world/europe/serbias-presidential-frontrunner-says-blast-cause-unknown-too-soon-blame-russia-2026-12-25/"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Serbia",
+     "url": "https://en.wikipedia.org/wiki/Serbia"
+    },
+    {
+     "outlet": "Wikipedia: President of Serbia",
+     "url": "https://en.wikipedia.org/wiki/President_of_Serbia"
+    },
+    {
+     "outlet": "Wikipedia: Student List",
+     "url": "https://en.wikipedia.org/wiki/Student_List"
+    },
+    {
+     "outlet": "Wikipedia: Radomir Saičić",
+     "url": "https://en.wikipedia.org/wiki/Radomir_Sai%C4%8Di%C4%87"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "a chemistry prof wants the top job",
+     "imageCredit": "Wikimedia Commons, via “Radomir Saičić”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_686fb58e927b.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "serbia is voting for a president, the boss of the whole country.",
+     "imageCredit": "Wikimedia Commons, via “President of Serbia”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_2a2535b7db9d.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "long ago, serbia crowned emperors. today, people pick by voting.",
+     "imageCredit": "Wikimedia Commons, via “Serbia”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_5927cc152287.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "three people are running. one is radomir saičić, a chemist and teacher.",
+     "imageCredit": "Wikimedia Commons, via “Serbia”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_4d6bb2f2a4f2.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "his team grew from student protests against leaders cheating with power.",
+     "imageCredit": "Wikimedia Commons, via “Serbia”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_d26ea94b472d.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "student list's earlier 2026 vote win",
+     "stat": "53.69%",
+     "imageCredit": "Wikimedia Commons, via “Serbia”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_35cfc8d9ac4e.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "it shows a group started by students can win really big votes.",
+     "imageCredit": "Wikimedia Commons, via “Serbia”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_2fcb87ff667e.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "who moves into the president's house? stay tuned 🗳️",
+     "imageCredit": "Wikimedia Commons, via “President of Serbia”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_cc78febe0514.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-28-130e4677",
+   "headline": "Libya's eastern army passes from dad to son",
+   "category": "Politics and elections",
+   "date": "2026-12-28",
+   "developing": false,
+   "sources": [
+    {
+     "outlet": "MENA via The New Arab",
+     "url": "https://www.newarab.com/news/new-commander-chief-eastern-libyas-army-sworn"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Saddam Haftar",
+     "url": "https://en.wikipedia.org/wiki/Saddam_Haftar"
+    },
+    {
+     "outlet": "Wikipedia: Libyan Arab Armed Forces",
+     "url": "https://en.wikipedia.org/wiki/Libyan_Arab_Armed_Forces"
+    },
+    {
+     "outlet": "Wikipedia: Khalifa Haftar",
+     "url": "https://en.wikipedia.org/wiki/Khalifa_Haftar"
+    },
+    {
+     "outlet": "Wikipedia: Government of National Stability",
+     "url": "https://en.wikipedia.org/wiki/Government_of_National_Stability"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "dad just handed his army to son",
+     "imageCredit": "Wikimedia Commons, via “Saddam Haftar”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_dbaa71a5f873.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "in libya, saddam haftar became the boss of the army his dad led.",
+     "imageCredit": "Wikimedia Commons, via “Saddam Haftar”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_c21af0183688.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "his dad, khalifa haftar, was born in 1943.",
+     "imageCredit": "Wikimedia Commons, via “Khalifa Haftar”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_07a3e42b3fe2.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "here's the thing: libya has two rival governments, like two class captains.",
+     "imageCredit": "Wikimedia Commons, via “Government of National Stability”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_2096a3e873fa.jpg"
+    },
+    {
+     "kind": "reaction",
+     "text": "the army boss really runs eastern libya. now that's saddam.",
+     "emoji": "👀",
+     "imageCredit": "Wikimedia Commons, via “Libyan Arab Armed Forces”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_ba114c539db4.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "whoever leads the army often decides who's really the boss of a place.",
+     "imageCredit": "Wikimedia Commons, via “Libyan Arab Armed Forces”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_01034e7987f5.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "a family passing down power, like a family shop. but bigger.",
+     "imageCredit": "Wikimedia Commons, via “Libyan Arab Armed Forces”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_193b3f5d2689.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-28-3dc2b4b8",
+   "headline": "Sheikh Hasina turned away at Bangladesh border",
+   "category": "Law and crime",
+   "date": "2026-12-28",
+   "developing": true,
+   "sources": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina"
+    },
+    {
+     "outlet": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/sheikh-hasina-return-to-bangladesh-awami-league-west-bengal-border-protests-celebrations-live-updates-december-28-2026/article71863153.ece"
+    },
+    {
+     "outlet": "The New York Times",
+     "url": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Prime Minister of Bangladesh",
+     "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Bangladesh"
+    },
+    {
+     "outlet": "Wikipedia: Sheikh Hasina",
+     "url": "https://en.wikipedia.org/wiki/Sheikh_Hasina"
+    },
+    {
+     "outlet": "Wikipedia: Petrapole",
+     "url": "https://en.wikipedia.org/wiki/Petrapole"
+    },
+    {
+     "outlet": "Wikipedia: West Bengal",
+     "url": "https://en.wikipedia.org/wiki/West_Bengal"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "an ex-leader got stopped at the border",
+     "imageCredit": "Wikimedia Commons, via “Sheikh Hasina”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_9be627547f9b.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "sheikh hasina used to be prime minister, the boss of bangladesh's government.",
+     "imageCredit": "Wikimedia Commons, via “Sheikh Hasina”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_01cdba625d2a.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "she lost power in 2024. back home, she faces a death sentence.",
+     "imageCredit": "Wikimedia Commons, via “Prime Minister of Bangladesh”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_a2d1fc1af33e.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "she went to petrapole, a big border gate between india and bangladesh.",
+     "imageCredit": "Wikimedia Commons, via “Petrapole”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_99d11ad316dd.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "she spoke to reporters for the first time since 2024.",
+     "imageCredit": "Wikimedia Commons, via “Sheikh Hasina”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_98a9052f0d52.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "she waited at the border check. but she was not let in.",
+     "imageCredit": "Wikimedia Commons, via “West Bengal”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_dfc3baa223a3.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "bangladesh has a new prime minister now, and who gets in shows who's in charge.",
+     "imageCredit": "Wikimedia Commons, via “Prime Minister of Bangladesh”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_bfb567a25710.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "her next stop: back to new delhi.",
+     "imageCredit": "Wikimedia Commons, via “Prime Minister of Bangladesh”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_23c049b30874.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-27-840e981f",
+   "headline": "Six river neighbors meet in gorgeous Guilin",
+   "category": "International relations",
+   "date": "2026-12-27",
+   "developing": false,
+   "sources": [
+    {
+     "outlet": "Voice of Vietnam",
+     "url": "https://english.vov.vn/en/politics/pm-hung-attends-plenary-session-of-5th-lancang-mekong-cooperation-leaders-meeting-post1801656.vov"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Lancang–Mekong Cooperation",
+     "url": "https://en.wikipedia.org/wiki/Lancang%E2%80%93Mekong_Cooperation"
+    },
+    {
+     "outlet": "Wikipedia: Guilin",
+     "url": "https://en.wikipedia.org/wiki/Guilin"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "one river, six countries, one meeting",
+     "imageCredit": "Wikimedia Commons, via “Guilin”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_fc68f57893cc.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "leaders from countries along one big river met in guilin, china.",
+     "imageCredit": "Wikimedia Commons, via “Guilin”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_3e1cd867d1d2.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "in china it's called the lancang. further down, it's the mekong.",
+     "imageCredit": "Wikimedia Commons, via “Guilin”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_797bba33058f.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "downstream: cambodia, laos, myanmar, vietnam and thailand.",
+     "imageCredit": "Wikimedia Commons, via “Guilin”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_9276a0df24cd.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "time these leaders have met",
+     "stat": "5th",
+     "imageCredit": "Wikimedia Commons, via “Guilin”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_567ea35e789c.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "a river is like a shared juice box: what happens upstream reaches everyone downstream.",
+     "imageCredit": "Wikimedia Commons, via “Guilin”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_3e1cd867d1d2.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "they've been river buddies since 2016. 🌊",
+     "imageCredit": "Wikimedia Commons, via “Guilin”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_fc68f57893cc.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-28-3ddc2e8d",
+   "headline": "Home building collapses in Leverkusen, Germany",
+   "category": "Disasters and accidents",
+   "date": "2026-12-28",
+   "developing": true,
+   "sources": [
+    {
+     "outlet": "DPA via The Korea Times",
+     "url": "https://www.koreatimes.co.kr/world/20261229/two-dead-and-10-missing-in-germany-after-apartment-building-collapses"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Leverkusen",
+     "url": "https://en.wikipedia.org/wiki/Leverkusen"
+    },
+    {
+     "outlet": "Wikipedia: North Rhine-Westphalia",
+     "url": "https://en.wikipedia.org/wiki/North_Rhine-Westphalia"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "a home building fell down in germany",
+     "imageCredit": "Wikimedia Commons, via “Leverkusen”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_54a4edcbdf36.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "in leverkusen, germany, a building where people lived fell down.",
+     "imageCredit": "Wikimedia Commons, via “Leverkusen”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_318e93863c16.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "two people died. people are still finding out what happened.",
+     "imageCredit": "Wikimedia Commons, via “Leverkusen”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_11e476a18604.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "people still missing",
+     "stat": "10",
+     "imageCredit": "Wikimedia Commons, via “North Rhine-Westphalia”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_00683579bc9f.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "leverkusen sits by the rhine river, next to the city of cologne.",
+     "imageCredit": "Wikimedia Commons, via “Leverkusen”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_c91157b87a10.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "a home is where we should feel safe, so this is very hard for families.",
+     "imageCredit": "Wikimedia Commons, via “Leverkusen”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_47382a1bd4f7.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "🕯️ we're thinking of everyone waiting for news.",
+     "imageCredit": "Wikimedia Commons, via “North Rhine-Westphalia”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_faf84b7be2e7.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-27-f5e11f2a",
+   "headline": "Maldives brings back resort holiday parties",
+   "category": "Law and crime",
+   "date": "2026-12-27",
+   "developing": false,
+   "sources": [
+    {
+     "outlet": "AFP via Malay Mail",
+     "url": "https://www.malaymail.com/news/world/2026/12/27/maldives-lifts-christmas-new-year-restrictions-after-us-warning-over-tourism/248651"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Maldives",
+     "url": "https://en.wikipedia.org/wiki/Maldives"
+    },
+    {
+     "outlet": "Wikipedia: Politics of the Maldives",
+     "url": "https://en.wikipedia.org/wiki/Politics_of_the_Maldives"
+    },
+    {
+     "outlet": "Wikipedia: Christmas",
+     "url": "https://en.wikipedia.org/wiki/Christmas"
+    },
+    {
+     "outlet": "Wikipedia: New Year",
+     "url": "https://en.wikipedia.org/wiki/New_Year"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "maldives said no party. then: jk",
+     "imageCredit": "Wikimedia Commons, via “Maldives”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_61191d4270e0.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "the maldives is a country made of islands in the indian ocean.",
+     "imageCredit": "Wikimedia Commons, via “Maldives”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_6c62a147caa4.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "it made rules limiting christmas and new year parties at tourist resorts.",
+     "imageCredit": "Wikimedia Commons, via “Christmas”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_18236b12795f.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "resorts are fancy vacation hotels where visitors come to stay.",
+     "imageCredit": "Wikimedia Commons, via “Christmas”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_47f03113b504.jpg"
+    },
+    {
+     "kind": "reaction",
+     "text": "then the united states said: not cool.",
+     "emoji": "🙅",
+     "imageCredit": "Wikimedia Commons, via “Christmas”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_5c04fa0cf763.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "if you dream of a beach holiday there, the countdown party is allowed again.",
+     "imageCredit": "Wikimedia Commons, via “New Year”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_889e2058b952.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "the maldives changed its mind. party hats back on! 🎉",
+     "imageCredit": "Wikimedia Commons, via “Christmas”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_845e8d84a1a1.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-27-7f201d59",
+   "headline": "River neighbors meet in pretty Guilin",
+   "category": "International relations",
+   "date": "2026-12-27",
+   "developing": true,
+   "sources": [
+    {
+     "outlet": "Voice of Vietnam",
+     "url": "https://english.vov.vn/en/politics/pm-hung-attends-plenary-session-of-5th-lancang-mekong-cooperation-leaders-meeting-post1801656.vov"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Lancang–Mekong Cooperation",
+     "url": "https://en.wikipedia.org/wiki/Lancang%E2%80%93Mekong_Cooperation"
+    },
+    {
+     "outlet": "Wikipedia: Guilin",
+     "url": "https://en.wikipedia.org/wiki/Guilin"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "6 countries, 1 river, group chat irl",
+     "imageCredit": "Wikimedia Commons, via “Guilin”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_fc68f57893cc.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "leaders from countries along one big river are meeting in guilin, china.",
+     "imageCredit": "Wikimedia Commons, via “Guilin”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_3e1cd867d1d2.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "guilin is famous for its bumpy, rocky hill scenery.",
+     "imageCredit": "Wikimedia Commons, via “Guilin”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_797bba33058f.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "in china the river is called lancang. farther down, it's the mekong.",
+     "imageCredit": "Wikimedia Commons, via “Guilin”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_567ea35e789c.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "cambodia, laos, myanmar, vietnam and thailand are downstream, like kids down a slide.",
+     "imageCredit": "Wikimedia Commons, via “Guilin”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_9276a0df24cd.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "sharing one river is like sharing one juice box. everybody has to get along.",
+     "imageCredit": "Wikimedia Commons, via “Guilin”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_fc68f57893cc.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "the club started in 2016. this is meetup number 5!",
+     "imageCredit": "Wikimedia Commons, via “Guilin”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_3e1cd867d1d2.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-27-b08d99e0",
+   "headline": "Haiti's election list leaves out big names",
+   "category": "Politics and elections",
+   "date": "2026-12-27",
+   "developing": true,
+   "sources": [
+    {
+     "outlet": "Reuters",
+     "url": "https://www.reuters.com/world/americas/haiti-omits-former-president-candidate-list-2027-presidential-election-2026-12-27/"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Haiti",
+     "url": "https://en.wikipedia.org/wiki/Haiti"
+    },
+    {
+     "outlet": "Wikipedia: Provisional Electoral Council",
+     "url": "https://en.wikipedia.org/wiki/Provisional_Electoral_Council"
+    },
+    {
+     "outlet": "Wikipedia: President of Haiti",
+     "url": "https://en.wikipedia.org/wiki/President_of_Haiti"
+    },
+    {
+     "outlet": "Wikipedia: Michel Martelly",
+     "url": "https://en.wikipedia.org/wiki/Michel_Martelly"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "haiti's election guest list just dropped",
+     "imageCredit": "Wikimedia Commons, via “Haiti”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_98fea0e30bb2.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "haiti will pick a new president, the country's top boss, in 2027.",
+     "imageCredit": "Wikimedia Commons, via “President of Haiti”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_03ece849608b.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "of 33 people got a yes",
+     "stat": "19",
+     "imageCredit": "Wikimedia Commons, via “Provisional Electoral Council”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_b3199ae7c1a1.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "michel martelly, a musician who was president, is off the list.",
+     "imageCredit": "Wikimedia Commons, via “Michel Martelly”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_c9e7d13f4265.jpg"
+    },
+    {
+     "kind": "reaction",
+     "text": "also out: jocelerme privert, martine moïse, claude joseph.",
+     "emoji": "😮",
+     "imageCredit": "Wikimedia Commons, via “Haiti”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_ce24280f8fde.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "whoever makes the list decides who haitians can actually vote for.",
+     "imageCredit": "Wikimedia Commons, via “Haiti”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_7749e158d327.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "it's only the first draft of the list. stay tuned.",
+     "imageCredit": "Wikimedia Commons, via “Haiti”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_98fea0e30bb2.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-27-6666eb5a",
+   "headline": "Malaysia party quits, then stays for king",
+   "category": "Politics and elections",
+   "date": "2026-12-27",
+   "developing": false,
+   "sources": [
+    {
+     "outlet": "AFP via The Manila Times",
+     "url": "https://www.manilatimes.net/2026/12/27/world/political-coalition-agrees-to-stay-in-malaysian-government/2497880"
+    },
+    {
+     "outlet": "Free Malaysia Today",
+     "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/27/after-meeting-king-zahid-says-he-ll-return-as-dpm"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Barisan Nasional",
+     "url": "https://en.wikipedia.org/wiki/Barisan_Nasional"
+    },
+    {
+     "outlet": "Wikipedia: Ahmad Zahid Hamidi",
+     "url": "https://en.wikipedia.org/wiki/Ahmad_Zahid_Hamidi"
+    },
+    {
+     "outlet": "Wikipedia: Malaysia",
+     "url": "https://en.wikipedia.org/wiki/Malaysia"
+    },
+    {
+     "outlet": "Wikipedia: Prime Minister of Malaysia",
+     "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Malaysia"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "they broke up. the king said: stay.",
+     "imageCredit": "Wikimedia Commons, via “Malaysia”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_2c2f849132f9.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "on december 21, barisan nasional stopped supporting prime minister anwar ibrahim, the government's boss.",
+     "imageCredit": "Wikimedia Commons, via “Barisan Nasional”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_3536d77f7b3c.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "ahmad zahid hamidi leads barisan nasional, like a team captain.",
+     "imageCredit": "Wikimedia Commons, via “Ahmad Zahid Hamidi”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_6d991fea5b90.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "but malaysia's king, ibrahim iskandar, told them what to do.",
+     "imageCredit": "Wikimedia Commons, via “Barisan Nasional”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_27838cabee6e.jpg"
+    },
+    {
+     "kind": "reaction",
+     "text": "so their ministers are staying on the boss's team anyway.",
+     "emoji": "😅",
+     "imageCredit": "Wikimedia Commons, via “Barisan Nasional”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_44e5bb32e072.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "seats barisan nasional holds in parliament",
+     "stat": "30",
+     "imageCredit": "Wikimedia Commons, via “Barisan Nasional”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_bb41c7eb3241.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "it's like quitting the group project, but the teacher says keep doing your jobs.",
+     "imageCredit": "Wikimedia Commons, via “Ahmad Zahid Hamidi”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_e2990da37aba.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "malaysia has a king and a prime minister. two bosses! 👑",
+     "imageCredit": "Wikimedia Commons, via “Ahmad Zahid Hamidi”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_6038da5b8ac8.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-28-6aca7c36",
+   "headline": "Hasina turned away at Bangladesh border",
+   "category": "Law and crime",
+   "date": "2026-12-28",
+   "developing": true,
+   "sources": [
+    {
+     "outlet": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/sheikh-hasina-return-to-bangladesh-awami-league-west-bengal-border-protests-celebrations-live-updates-december-28-2026/article71863153.ece"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina"
+    },
+    {
+     "outlet": "The New York Times",
+     "url": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Prime Minister of Bangladesh",
+     "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Bangladesh"
+    },
+    {
+     "outlet": "Wikipedia: Sheikh Hasina",
+     "url": "https://en.wikipedia.org/wiki/Sheikh_Hasina"
+    },
+    {
+     "outlet": "Wikipedia: Petrapole",
+     "url": "https://en.wikipedia.org/wiki/Petrapole"
+    },
+    {
+     "outlet": "Wikipedia: West Bengal",
+     "url": "https://en.wikipedia.org/wiki/West_Bengal"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "ex-leader waits at border, door stays shut",
+     "imageCredit": "Wikimedia Commons, via “Sheikh Hasina”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_9be627547f9b.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "sheikh hasina used to be the boss of bangladesh. she lost power in 2024.",
+     "imageCredit": "Wikimedia Commons, via “Sheikh Hasina”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_01cdba625d2a.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "she went to petrapole, a border crossing in india, to try going home.",
+     "imageCredit": "Wikimedia Commons, via “Petrapole”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_99d11ad316dd.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "she talked to reporters there for the first time since 2024.",
+     "imageCredit": "Wikimedia Commons, via “Sheikh Hasina”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_98a9052f0d52.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "she waited at the check post. bangladesh said no, you can't come in.",
+     "imageCredit": "Wikimedia Commons, via “Prime Minister of Bangladesh”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_23c049b30874.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "back home, she faces a death sentence for her role in the july massacre.",
+     "imageCredit": "Wikimedia Commons, via “Prime Minister of Bangladesh”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_68268cfcb596.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "she led bangladesh longer than any other prime minister, so her every move is big news.",
+     "imageCredit": "Wikimedia Commons, via “Prime Minister of Bangladesh”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_a2d1fc1af33e.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "for now, she says she's heading back to new delhi.",
+     "imageCredit": "Wikimedia Commons, via “West Bengal”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_dfc3baa223a3.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-28-a3d83381",
+   "headline": "Police stop alleged plot against Hasina",
+   "category": "Law and crime",
+   "date": "2026-12-28",
+   "developing": true,
+   "sources": [
+    {
+     "outlet": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/alleged-bnp-leader-among-three-held-with-firearms-ahead-of-hasinas-planned-bangladesh-return/article71864056.ece"
+    },
+    {
+     "outlet": "The Tribune",
+     "url": "https://www.tribuneindia.com/news/world/plot-to-assassinate-sheikh-hasina-busted-3-held-in-west-bengal/"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: West Bengal Police",
+     "url": "https://en.wikipedia.org/wiki/West_Bengal_Police"
+    },
+    {
+     "outlet": "Wikipedia: Pistol",
+     "url": "https://en.wikipedia.org/wiki/Pistol"
+    },
+    {
+     "outlet": "Wikipedia: Cartridge (firearms)",
+     "url": "https://en.wikipedia.org/wiki/Cartridge_(firearms)"
+    },
+    {
+     "outlet": "Wikipedia: Ammunition",
+     "url": "https://en.wikipedia.org/wiki/Ammunition"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "police say they stopped a secret plan",
+     "imageCredit": "Wikimedia Commons, via “West Bengal Police”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_2eb71ea3440f.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "police in west bengal, india, arrested three men in a town called bongaon.",
+     "imageCredit": "Wikimedia Commons, via “Pistol”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_26e3bc1b161b.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "rounds of ammo, plus two pistols",
+     "stat": "15",
+     "imageCredit": "Wikimedia Commons, via “Cartridge (firearms)”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_65f96252c16e.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "police say a party leader in benapole, bangladesh, planned to pay someone to kill hasina.",
+     "imageCredit": "Wikimedia Commons, via “Ammunition”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_46c7941e8072.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "hasina, bangladesh's former leader, was planning to go home through this border.",
+     "imageCredit": "Wikimedia Commons, via “West Bengal Police”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_2eb71ea3440f.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "it shows her trip home could have been very dangerous.",
+     "imageCredit": "Wikimedia Commons, via “Pistol”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_4fffa237f304.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "the plot is still \"alleged,\" so police are still finding out.",
+     "imageCredit": "Wikimedia Commons, via “Cartridge (firearms)”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_c4186c177f94.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-26-b60441fc",
+   "headline": "Crowd crush at Tiakola concert in Cameroon",
+   "category": "Disasters and accidents",
+   "date": "2026-12-26",
+   "developing": true,
+   "sources": [
+    {
+     "outlet": "Reuters",
+     "url": "https://www.reuters.com/world/africa/least-21-killed-cameroon-stadium-crush-ahead-concert-2026-12-27/"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Crowd collapses and crushes",
+     "url": "https://en.wikipedia.org/wiki/Crowd_collapses_and_crushes"
+    },
+    {
+     "outlet": "Wikipedia: Tiakola",
+     "url": "https://en.wikipedia.org/wiki/Tiakola"
+    },
+    {
+     "outlet": "Wikipedia: Yaoundé",
+     "url": "https://en.wikipedia.org/wiki/Yaound%C3%A9"
+    },
+    {
+     "outlet": "Wikipedia: Cameroon",
+     "url": "https://en.wikipedia.org/wiki/Cameroon"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "a concert night turned very sad",
+     "imageCredit": "Wikimedia Commons, via “Tiakola”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_854461fcf114.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "thousands of fans came to see rapper tiakola in yaoundé, cameroon's capital city.",
+     "imageCredit": "Wikimedia Commons, via “Tiakola”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_5f4f065ca292.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "too many people got squeezed together. this is called a crowd crush.",
+     "imageCredit": "Wikimedia Commons, via “Crowd collapses and crushes”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_e7932330b90b.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "people lost their lives, at least",
+     "stat": "21",
+     "imageCredit": "Wikimedia Commons, via “Yaoundé”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_f1c249c3a803.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "31 more people were hurt.",
+     "imageCredit": "Wikimedia Commons, via “Yaoundé”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_4ba490c8390f.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "in a very packed crowd, people get pressed together and can't move on their own.",
+     "imageCredit": "Wikimedia Commons, via “Cameroon”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_e38940d850ec.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "🕯️ people are still finding out exactly what happened.",
+     "imageCredit": "Wikimedia Commons, via “Yaoundé”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_00f08da65f67.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-26-04a5e22c",
+   "headline": "Avalanche and boulder kill seven in Kashmir",
+   "category": "Disasters and accidents",
+   "date": "2026-12-26",
+   "developing": false,
+   "sources": [
+    {
+     "outlet": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/ladakh/several-people-dead-and-many-rescued-following-avalanche-in-ladakh/article71858625.ece"
+    },
+    {
+     "outlet": "The Standard",
+     "url": "https://www.thestandard.com.hk/world/article/352379/Avalanche-falling-boulder-kill-7-in-Indian-Kashmir-after-heavy-snowfall"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Avalanche",
+     "url": "https://en.wikipedia.org/wiki/Avalanche"
+    },
+    {
+     "outlet": "Wikipedia: Jammu and Kashmir (union territory)",
+     "url": "https://en.wikipedia.org/wiki/Jammu_and_Kashmir_(union_territory)"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "snow and rock fell in kashmir",
+     "imageCredit": "Wikimedia Commons, via “Avalanche”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_822e75ff6380.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "seven people died in jammu and kashmir, a mountain area in india.",
+     "imageCredit": "Wikimedia Commons, via “Jammu and Kashmir (union territory)”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_48e78b012672.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "an avalanche happened. that's when lots of snow suddenly rushes down a mountain.",
+     "imageCredit": "Wikimedia Commons, via “Avalanche”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_50a3915d20a5.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "a falling boulder, which is a giant rock, also hit.",
+     "imageCredit": "Wikimedia Commons, via “Avalanche”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_76d15ccc79a7.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "people lost their lives",
+     "stat": "7",
+     "imageCredit": "Wikimedia Commons, via “Jammu and Kashmir (union territory)”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_59492a46eeac.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "if you visit snowy mountains, avalanches can start from heavy snow, or even people.",
+     "imageCredit": "Wikimedia Commons, via “Avalanche”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_f59bff83102b.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "🙏 we're thinking of the families in kashmir.",
+     "imageCredit": "Wikimedia Commons, via “Jammu and Kashmir (union territory)”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_68b925e8fa0d.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-27-761ffe99",
+   "headline": "Serbia votes: a chemist vs two party bosses",
+   "category": "Politics and elections",
+   "date": "2026-12-27",
+   "developing": true,
+   "sources": [
+    {
+     "outlet": "AFP via RTÉ",
+     "url": "https://www.rte.ie/news/2026/1227/1604089-serba-presidential-vote/"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Serbia",
+     "url": "https://en.wikipedia.org/wiki/Serbia"
+    },
+    {
+     "outlet": "Wikipedia: President of Serbia",
+     "url": "https://en.wikipedia.org/wiki/President_of_Serbia"
+    },
+    {
+     "outlet": "Wikipedia: Student List",
+     "url": "https://en.wikipedia.org/wiki/Student_List"
+    },
+    {
+     "outlet": "Wikipedia: Radomir Saičić",
+     "url": "https://en.wikipedia.org/wiki/Radomir_Sai%C4%8Di%C4%87"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "students picked a chemist for president??",
+     "imageCredit": "Wikimedia Commons, via “Radomir Saičić”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_686fb58e927b.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "today serbia picks a new president: the big boss who speaks for the country.",
+     "imageCredit": "Wikimedia Commons, via “Serbia”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_4d6bb2f2a4f2.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "three people want the job, and this palace, novi dvor.",
+     "imageCredit": "Wikimedia Commons, via “President of Serbia”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_cc78febe0514.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "radomir saičić is a chemist. he's up against two party leaders, dačić and karić.",
+     "imageCredit": "Wikimedia Commons, via “President of Serbia”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_2a2535b7db9d.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "here's the thing: the \"student list\" is 250 grown-ups that students picked.",
+     "imageCredit": "Wikimedia Commons, via “Serbia”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_2fcb87ff667e.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "student list's win in 2026 vote",
+     "stat": "53.69%",
+     "imageCredit": "Wikimedia Commons, via “Serbia”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_5927cc152287.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "the president leads the army and speaks for about 6.5 million people, at home and abroad.",
+     "imageCredit": "Wikimedia Commons, via “Serbia”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_d26ea94b472d.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "three names, one big chair. who sits down? we'll see!",
+     "imageCredit": "Wikimedia Commons, via “Serbia”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_35cfc8d9ac4e.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-27-b157e2bd",
+   "headline": "Malaysia's king tells quitting ministers: come back",
+   "category": "Politics and elections",
+   "date": "2026-12-27",
+   "developing": true,
+   "sources": [
+    {
+     "outlet": "Free Malaysia Today",
+     "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/27/after-meeting-king-zahid-says-he-ll-return-as-dpm"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: King of Malaysia",
+     "url": "https://en.wikipedia.org/wiki/King_of_Malaysia"
+    },
+    {
+     "outlet": "Wikipedia: Ibrahim Iskandar of Johor",
+     "url": "https://en.wikipedia.org/wiki/Ibrahim_Iskandar_of_Johor"
+    },
+    {
+     "outlet": "Wikipedia: Barisan Nasional",
+     "url": "https://en.wikipedia.org/wiki/Barisan_Nasional"
+    },
+    {
+     "outlet": "Wikipedia: Ahmad Zahid Hamidi",
+     "url": "https://en.wikipedia.org/wiki/Ahmad_Zahid_Hamidi"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "king says un-quit. they un-quit.",
+     "imageCredit": "Wikimedia Commons, via “King of Malaysia”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_e1bcd78bb968.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "some malaysian ministers, the country's top helpers, quit their jobs.",
+     "imageCredit": "Wikimedia Commons, via “Ahmad Zahid Hamidi”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_6d991fea5b90.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "then the king told them: come back. their team boss zahid said okay!",
+     "imageCredit": "Wikimedia Commons, via “Ibrahim Iskandar of Johor”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_c48519340908.jpg"
+    },
+    {
+     "kind": "reaction",
+     "text": "like quitting the team, then the coach says nope.",
+     "emoji": "😳",
+     "imageCredit": "Wikimedia Commons, via “King of Malaysia”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_4ab52f6d3aa5.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "fun fact: malaysia's king is picked by nine rulers, taking turns.",
+     "imageCredit": "Wikimedia Commons, via “King of Malaysia”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_d77cbdd30056.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "seats zahid's team holds in parliament",
+     "stat": "30",
+     "imageCredit": "Wikimedia Commons, via “King of Malaysia”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_d2138c4a36f7.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "zahid says the king wants malaysians to vote for new leaders by june 2027.",
+     "imageCredit": "Wikimedia Commons, via “Barisan Nasional”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_3536d77f7b3c.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "everyone back in class. a big vote is coming.",
+     "imageCredit": "Wikimedia Commons, via “Ibrahim Iskandar of Johor”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_9af61a4ef288.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-27-f5e3783e",
+   "headline": "Bangladesh: Hasina will be arrested if she returns",
+   "category": "Law and crime",
+   "date": "2026-12-27",
+   "developing": false,
+   "sources": [
+    {
+     "outlet": "AFP",
+     "url": "https://www.afp.com/en/hasina-will-be-arrested-immediately-if-she-returns-bangladesh-chief-prosecutor"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Bangladesh",
+     "url": "https://en.wikipedia.org/wiki/Bangladesh"
+    },
+    {
+     "outlet": "Wikipedia: Prime Minister of Bangladesh",
+     "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Bangladesh"
+    },
+    {
+     "outlet": "Wikipedia: Sheikh Hasina",
+     "url": "https://en.wikipedia.org/wiki/Sheikh_Hasina"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "a former boss can't come home",
+     "imageCredit": "Wikimedia Commons, via “Sheikh Hasina”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_9be627547f9b.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "sheikh hasina used to be bangladesh's prime minister: the boss of the country.",
+     "imageCredit": "Wikimedia Commons, via “Bangladesh”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_ac7b4afa722c.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "now she lives in india. that's called exile: living far from home.",
+     "imageCredit": "Wikimedia Commons, via “Prime Minister of Bangladesh”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_68268cfcb596.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "bangladesh's top lawyer says: if she comes back, we'll arrest her.",
+     "imageCredit": "Wikimedia Commons, via “Prime Minister of Bangladesh”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_a2d1fc1af33e.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "in 2025, a court said she did terrible things to many people.",
+     "imageCredit": "Wikimedia Commons, via “Prime Minister of Bangladesh”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_663531efee23.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "the court gave the harshest punishment, death, while she was away.",
+     "imageCredit": "Wikimedia Commons, via “Prime Minister of Bangladesh”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_bfb567a25710.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "she was boss longer than any other leader there, so almost 180 million people are watching.",
+     "imageCredit": "Wikimedia Commons, via “Bangladesh”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_b45a0156020c.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "will she come home? for now, she's staying in india.",
+     "imageCredit": "Wikimedia Commons, via “Bangladesh”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_edc03d8e4fbc.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-26-8d05324d",
+   "headline": "Sit-in grounds 30+ flights at Beirut airport",
+   "category": "Business and economy",
+   "date": "2026-12-26",
+   "developing": true,
+   "sources": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet"
+    },
+    {
+     "outlet": "Reuters",
+     "url": "https://www.reuters.com/world/middle-east/hezbollah-stages-longest-sit-in-yet-outside-beirut-airport-disrupting-travelers-2026-12-26/"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Flight cancellation and delay",
+     "url": "https://en.wikipedia.org/wiki/Flight_cancellation_and_delay"
+    },
+    {
+     "outlet": "Wikipedia: Beirut–Rafic Hariri International Airport",
+     "url": "https://en.wikipedia.org/wiki/Beirut%E2%80%93Rafic_Hariri_International_Airport"
+    },
+    {
+     "outlet": "Wikipedia: Hezbollah",
+     "url": "https://en.wikipedia.org/wiki/Hezbollah"
+    },
+    {
+     "outlet": "Wikipedia: Sit-in",
+     "url": "https://en.wikipedia.org/wiki/Sit-in"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "over 30 flights just stayed home",
+     "imageCredit": "Wikimedia Commons, via “Beirut–Rafic Hariri International Airport”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_85acb9e3b6d4.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "in beirut, lebanon, more than 30 flights got canceled. the planes didn't go.",
+     "imageCredit": "Wikimedia Commons, via “Beirut–Rafic Hariri International Airport”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_ae49cacb00e1.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "why? people sat down and wouldn't move. that's called a sit-in.",
+     "imageCredit": "Wikimedia Commons, via “Sit-in”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_0048947e8f99.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "they blocked roads with rubble from buildings hit by israeli airstrikes.",
+     "imageCredit": "Wikimedia Commons, via “Flight cancellation and delay”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_6479c79614d5.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "the protesters support hezbollah, a lebanese political party with its own fighters.",
+     "imageCredit": "Wikimedia Commons, via “Beirut–Rafic Hariri International Airport”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_9034d56a6283.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "flights canceled",
+     "stat": "30+",
+     "imageCredit": "Wikimedia Commons, via “Flight cancellation and delay”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_7b96b1a2c313.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "it's lebanon's only working passenger airport, so blocked roads leave lots of trips stuck.",
+     "imageCredit": "Wikimedia Commons, via “Flight cancellation and delay”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_53f1b8e2cae7.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "it's their longest sit-in yet. nobody knows when it ends.",
+     "imageCredit": "Wikimedia Commons, via “Beirut–Rafic Hariri International Airport”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_e83141892d82.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-26-a01cdf25",
+   "headline": "Rising river: a whole Paraguay town asked to leave",
+   "category": "Disasters and accidents",
+   "date": "2026-12-26",
+   "developing": true,
+   "sources": [
+    {
+     "outlet": "AFP",
+     "url": "https://www.afp.com/en/paraguay-evacuates-town-7500-amid-floods-linked-el-nino"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Paraguay",
+     "url": "https://en.wikipedia.org/wiki/Paraguay"
+    },
+    {
+     "outlet": "Wikipedia: Politics of Paraguay",
+     "url": "https://en.wikipedia.org/wiki/Politics_of_Paraguay"
+    },
+    {
+     "outlet": "Wikipedia: Alberdi, Paraguay",
+     "url": "https://en.wikipedia.org/wiki/Alberdi%2C_Paraguay"
+    },
+    {
+     "outlet": "Wikipedia: Ñeembucú Department",
+     "url": "https://en.wikipedia.org/wiki/%C3%91eembuc%C3%BA_Department"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "a whole town is packing its bags",
+     "imageCredit": "Wikimedia Commons, via “Alberdi, Paraguay”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_63ef17c26a66.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "paraguay asked everyone in a town called alberdi to leave, just in case.",
+     "imageCredit": "Wikimedia Commons, via “Paraguay”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_200a8615db6c.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "rain from el niño, a warm-ocean weather thing, is filling the paraguay river.",
+     "imageCredit": "Wikimedia Commons, via “Ñeembucú Department”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_369dc9613ca7.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "alberdi has just one road out, and water could cover it.",
+     "imageCredit": "Wikimedia Commons, via “Politics of Paraguay”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_2ea4a2761d28.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "people asked to pack up",
+     "stat": "7,500",
+     "imageCredit": "Wikimedia Commons, via “Politics of Paraguay”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_c470f8f242a6.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "leaving is a choice, not a must. it's about getting safe before the water arrives.",
+     "imageCredit": "Wikimedia Commons, via “Politics of Paraguay”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_6d85f88fddc5.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "everyone's watching the river now. it's still rising.",
+     "imageCredit": "Wikimedia Commons, via “Paraguay”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_5c77385418ed.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-25-acbe1f36",
+   "headline": "House explosion in German herb town hurts ten",
+   "category": "Disasters and accidents",
+   "date": "2026-12-25",
+   "developing": true,
+   "sources": [
+    {
+     "outlet": "Merkur",
+     "url": "https://www.merkur.de/welt/explosionen-an-weihnachten-in-juelich-und-bockau-viele-verletzte-zr-94654128.html"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Bockau",
+     "url": "https://en.wikipedia.org/wiki/Bockau"
+    },
+    {
+     "outlet": "Wikipedia: Saxony",
+     "url": "https://en.wikipedia.org/wiki/Saxony"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "a house exploded in a german town",
+     "imageCredit": "Wikimedia Commons, via “Bockau”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_b108e204a7c0.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "on christmas day, a house exploded in bockau, a town in germany.",
+     "imageCredit": "Wikimedia Commons, via “Bockau”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_8ed6193fe644.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "people were hurt",
+     "stat": "10",
+     "imageCredit": "Wikimedia Commons, via “Bockau”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_11beab9f0a7f.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "bockau is in saxony, a part of germany.",
+     "imageCredit": "Wikimedia Commons, via “Saxony”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_bb7c3a6d6df5.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "bockau is a quiet town known for growing herbs, like angelica.",
+     "imageCredit": "Wikimedia Commons, via “Bockau”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_d0aa52847c5b.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "it was someone's home, a place meant to feel safe. that's why it feels so big.",
+     "imageCredit": "Wikimedia Commons, via “Saxony”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_cae63ab19639.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "we don't know yet why it happened. we hope everyone heals. 🙏",
+     "imageCredit": "Wikimedia Commons, via “Saxony”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_923df1246c9c.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-26-98010578",
+   "headline": "Crowd crush at food giveaway in Nigeria",
+   "category": "Disasters and accidents",
+   "date": "2026-12-26",
+   "developing": true,
+   "sources": [
+    {
+     "outlet": "AP",
+     "url": "https://apnews.com/article/nigeria-second-stampede-christmas-687c1dbfe11a9c975ba1b5fa7f575d1b"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: Crowd collapses and crushes",
+     "url": "https://en.wikipedia.org/wiki/Crowd_collapses_and_crushes"
+    },
+    {
+     "outlet": "Wikipedia: Bauchi State",
+     "url": "https://en.wikipedia.org/wiki/Bauchi_State"
+    },
+    {
+     "outlet": "Wikipedia: Nigeria",
+     "url": "https://en.wikipedia.org/wiki/Nigeria"
+    },
+    {
+     "outlet": "Wikipedia: Food distribution",
+     "url": "https://en.wikipedia.org/wiki/Food_distribution"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "a sad day in nigeria 🕯️",
+     "imageCredit": "Wikimedia Commons, via “Bauchi State”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_2cbf7dc1fb1b.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "in bauchi state, nigeria, many people gathered where food was being given out.",
+     "imageCredit": "Wikimedia Commons, via “Food distribution”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_a15639144d8e.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "too many people squeezed together. that's called a crowd crush.",
+     "imageCredit": "Wikimedia Commons, via “Crowd collapses and crushes”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_e7932330b90b.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "people died, at least",
+     "stat": "21",
+     "imageCredit": "Wikimedia Commons, via “Nigeria”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_cceb66e6b2c7.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "it's the second time this has happened in nigeria in two days.",
+     "imageCredit": "Wikimedia Commons, via “Bauchi State”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_66adfd272cd7.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "with 8 to 10 people per square meter, people get pushed along.",
+     "imageCredit": "Wikimedia Commons, via “Crowd collapses and crushes”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_58eb61c7f9c6.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "when crowds get too tight, people can't move freely. giving everyone space keeps them safe.",
+     "imageCredit": "Wikimedia Commons, via “Bauchi State”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_99ba9cbb4086.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "many more were hurt. people are still finding out more. 🕯️",
+     "imageCredit": "Wikimedia Commons, via “Bauchi State”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_6ddefce61e40.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  },
+  {
+   "id": "local-2026-12-25-c533120c",
+   "headline": "El Niño rains cause deadly landslides in Ecuador",
+   "category": "Disasters and accidents",
+   "date": "2026-12-25",
+   "developing": true,
+   "sources": [
+    {
+     "outlet": "Reuters",
+     "url": "https://www.reuters.com/business/environment/ecuador-landslides-triggered-by-heavy-rains-kill-17-2026-12-26/"
+    }
+   ],
+   "wikiLinks": [
+    {
+     "outlet": "Wikipedia: El Niño–Southern Oscillation",
+     "url": "https://en.wikipedia.org/wiki/El_Ni%C3%B1o%E2%80%93Southern_Oscillation"
+    },
+    {
+     "outlet": "Wikipedia: Atacames",
+     "url": "https://en.wikipedia.org/wiki/Atacames"
+    },
+    {
+     "outlet": "Wikipedia: Esmeraldas, Ecuador",
+     "url": "https://en.wikipedia.org/wiki/Esmeraldas%2C_Ecuador"
+    },
+    {
+     "outlet": "Wikipedia: Ecuador",
+     "url": "https://en.wikipedia.org/wiki/Ecuador"
+    }
+   ],
+   "slides": [
+    {
+     "kind": "hook",
+     "text": "sad news from ecuador's coast",
+     "imageCredit": "Wikimedia Commons, via “Atacames”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_6df050592300.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "in ecuador, heavy rain made dirt and mud slide down. that's a landslide.",
+     "imageCredit": "Wikimedia Commons, via “Ecuador”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_cd63695c096a.jpg"
+    },
+    {
+     "kind": "stat",
+     "text": "people died, at least",
+     "stat": "17",
+     "imageCredit": "Wikimedia Commons, via “Esmeraldas, Ecuador”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_89939f3fad97.jpg"
+    },
+    {
+     "kind": "photo",
+     "text": "it happened in atacames, a beach town, and esmeraldas, a port city.",
+     "imageCredit": "Wikimedia Commons, via “Atacames”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_d496bc30a0be.jpg"
+    },
+    {
+     "kind": "text",
+     "text": "the rain is linked to el niño: when the pacific ocean gets extra warm.",
+     "imageCredit": "Wikimedia Commons, via “El Niño–Southern Oscillation”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_d90651849d85.jpg"
+    },
+    {
+     "kind": "why",
+     "text": "el niño changes weather in lots of places, so warm water far away can reach your life too.",
+     "imageCredit": "Wikimedia Commons, via “El Niño–Southern Oscillation”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_d82e4de7e198.jpg"
+    },
+    {
+     "kind": "kicker",
+     "text": "people are still finding out more. thinking of everyone there. 🕯️",
+     "imageCredit": "Wikimedia Commons, via “Atacames”",
+     "imageURL": "https://raw.githubusercontent.com/tylko17/toileture-news/main/images/news_6c25196d2f07.jpg"
+    }
+   ],
+   "origin": "local-feed"
+  }
+ ]
+}
